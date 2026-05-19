@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Team | Maha-Sainik Canteen</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="assets/image/fevicon sainik.svg" rel="icon">
+  <link href="assets/image/fevicon sainik.svg" rel="apple-touch-icon">
+</head>
+<body>
+
+  
+<!-- TOP BAR -->
+
+<!-- hidden Google element -->
+<div id="google_translate_element" style="display:none;"></div>
+
+<script>
+/* 1 — init Google Translate */
+function googleTranslateElementInit() {
+  new google.translate.TranslateElement({
+    pageLanguage: 'en',
+    includedLanguages: 'en,mr,hi',
+    autoDisplay: false
+  }, 'google_translate_element');
+}
+
+/* 2 — wait for Google combo to be ready, then switch */
+function doTranslate(lang) {
+  if (lang === 'en') {
+    /* clear cookie and reload to restore English */
+    document.cookie = 'googtrans=/en/en; path=/';
+    document.cookie = 'googtrans=/en/en; path=/; domain=.' + location.hostname;
+    location.reload();
+    return;
+  }
+
+  /* poll every 100ms until Google's internal combo is ready */
+  var attempts = 0;
+  var interval = setInterval(function () {
+    var combo = document.querySelector('.goog-te-combo');
+    if (combo) {
+      clearInterval(interval);
+      combo.value = lang;
+      combo.dispatchEvent(new Event('change'));
+    }
+    attempts++;
+    if (attempts > 50) clearInterval(interval); /* stop after 5s */
+  }, 100);
+}
+</script>
+
+<!-- 3 — load Google Translate -->
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="tb-items">
+      <span><i class="fas fa-globe"></i>www.mahasainikcanteen.com</span>
+      <div class="tb-divider"></div>
+      <span><i class="fas fa-envelope"></i>info@mahasainikcanteen.com</span>
+      <div class="tb-divider"></div>
+      <span><i class="fas fa-phone"></i>+91 86575 85282</span>      
+    
+      <div class="tb-divider"></div>
+      <a href="https://wa.me/918657585282" target="_blank">
+        <i class="fab fa-whatsapp"></i>WhatsApp
+      </a>
+      <div class="tb-divider"></div>
+      <a href="contact.html">
+        <i class="fas fa-star"></i>Register Now →
+      </a>
+      <div class="tb-divider"></div>
+
+      <!-- TRANSLATE — inline with everything else -->
+      <div class="tb-translate">
+        <i class="fas fa-language"></i>
+        <select id="langSelect" onchange="doTranslate(this.value)">
+          <option value="en">English</option>
+          <option value="mr">मराठी</option>
+          <option value="hi">हिन्दी</option>
+        </select>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<header class="navbar" style="position:sticky;top:0;">
+  <div class="wrap">
+    <nav class="nav-inner">
+     <a href="index.html" class="logo d-flex align-items-center">
+          <img src="assets/image/home/sainik logo (1).png" alt="">
+          
+        </a>
+      <ul class="nav-menu">
+        <li ><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li>
+          <a href="index.html#ecosystem">Services <i class="fas fa-chevron-down" style="font-size:9px;margin-left:3px;"></i></a>
+          <ul class="drop">
+            <li><a href="agniveer.html">For Ex-servicemen</a></li>
+            <li><a href="brands.html">For Brands & Distributors</a></li>
+            <li><a href="customer.html">For Customers</a></li>
+          </ul>
+        </li>
+        <li><a href="founder.html">Founder</a></li>
+        <li class="active"><a href="team.html">Team</a></li>
+       
+        <li><a href="team.html#career">Career</a></li>
+         <li><a href="contact.html">Contact US</a></li>
+      </ul>
+    <a href="javascript:void(0)" id="brochureBtn" class="nav-cta">
+  <i class="fas fa-download" style="margin-right:6px;font-size:14px;"></i>Download Brochure
+</a>
+    <button class="hamburger" id="ham"><span></span><span></span><span></span></button>
+    </nav>
+    <nav class="mobile-nav" id="mobileNav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="founder.html">Founder</a>
+      <a href="index.html#ecosystem">Services</a>
+      <a href="team.html">Team</a>
+      <a href="contact.html">Contact & Register</a>
+       <a href="team.html#career">Career</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="wrap"><div class="page-hero-text">
+    <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Our Team</span></div>
+    <h1>The People Behind <span>Maha-Sainik Canteen</span></h1>
+  </div></div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="s-head-center sr" style="margin-bottom:52px;">
+      <span class="s-label">Our Team</span>
+      <h2 class="s-title">The Guardians of Our <span>Canteen Network</span></h2>
+      <p class="s-desc">A passionate team of veterans, entrepreneurs, and professionals who believe in building enterprises with discipline, honesty, and purpose.</p>
+    </div>
+
+    <!-- Leadership -->
+    <h3 style="font-family:var(--ff-head);font-size:24px;color:var(--fg);margin-bottom:28px;padding-bottom:12px;border-bottom:2px solid var(--cream2);" class="sr">Leadership</h3>
+    <div class="team-grid" style="margin-bottom:60px;">
+      <div class="team-card sr sr-d1">
+        <div class="team-card-img">
+          <img src="assets/image/team/team sachin sir.png" alt="Sachin Pawar">
+          <div class="team-card-overlay">
+            <a href="#" class="tc-soc"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="tc-soc"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="team-card-body">
+          <h3><a href="founder.html">Sachin Pawar</a></h3>
+          <p>Founder</p>
+        </div>
+      </div>
+      <div class="team-card sr sr-d2">
+        <div class="team-card-img">
+          <img src="assets/image/team/team vijay (1).png" alt="Operations Head">
+          <div class="team-card-overlay">
+            <a href="#" class="tc-soc"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="tc-soc"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="team-card-body"><h3>Vijay Powar</h3><p>Managing Director</p></div>
+      </div>
+      <div class="team-card sr sr-d3">
+        <div class="team-card-img">
+          <img src="assets/image/team/team sandeep.png" alt="Supply Chain">
+          <div class="team-card-overlay">
+            <a href="#" class="tc-soc"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="tc-soc"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="team-card-body"><h3>Sandeep Powar</h3><p>Director</p></div>
+      </div>
+      
+    </div>
+
+    <!-- Field Team -->
+        
+  </div>
+</section>
+
+<!-- Stats band -->
+<!-- ══════════ STATS ══════════ -->
+<div class="stats-band">
+  <div class="wrap">
+    <div class="stats-grid">
+      <div class="stat-card sr sr-d1">
+        <div class="icon-wrap"><img src="assets/image/icon/stat12.svg" alt="Store Icon" class="stat-icon"> </div><span class="num" data-target="2000" data-suffix="+">0</span><span class="lbl">Target Stores</span></div>
+      <div class="stat-card sr sr-d2">
+         <div class="icon-wrap"><img src="assets/image/icon/stat112.svg" alt="Store Icon" class="stat-icon"> </div><span class="num" data-target="25" data-suffix="M+">0</span><span class="lbl">Targeted Customers</span></div>
+      <div class="stat-card sr sr-d3">
+         <div class="icon-wrap"><img src="assets/image/icon/stat14.svg" alt="Store Icon" class="stat-icon"> </div><span class="num" data-target="36" >0</span><span class="lbl">Districts Across Maharashtra </span></div>
+      <div class="stat-card sr sr-d4">
+         <div class="icon-wrap"><img src="assets/image/icon/stat144.svg" alt="Store Icon" class="stat-icon"> </div><span class="num" data-target="4500" data-suffix="+">0</span><span class="lbl">SKUs with Centralized Supply</span></div>
+    </div>
+  </div>
+</div>
+
+
+<section class="cta-band">
+  <div class="wrap"><div class="cta-inner">
+    <span class="s-label light" style="justify-content:center;margin-bottom:14px;">Join Our Mission</span>
+    <h2>Want to Be Part of This <span>Growing Network?</span></h2>
+    <p>Whether you are an ex-serviceman looking to start your own store, or a professional wanting to join our core team — we want to hear from you.</p>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:8px;">
+      <a href="contact.html" class="btn-yl">Get in Touch <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </div></div>
+</section>
+
+<!-- Career Section -->
+<section class="section" id="career" style="padding:60px 0;">
+  <div class="wrap">
+    <div style="background:var(--cream2,#f5f0e8);border-radius:16px;padding:48px 40px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:28px;" class="sr">
+      <div style="flex:1;min-width:260px;">
+        <span class="s-label" style="margin-bottom:10px;display:inline-flex;">Careers</span>
+        <h2 style="font-family:var(--ff-head);font-size:28px;color:var(--fg);margin-bottom:12px;line-height:1.3;">Work With a <span style="color:var(--yl,#c39f33);">Purpose-Driven Team</span></h2>
+        <p style="color:var(--fg2);font-size:15px;line-height:1.7;max-width:520px;margin:0;">We're always looking for motivated individuals — veterans, professionals, and changemakers — ready to serve the nation through enterprise.</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:12px;align-items:flex-start;">
+        <div style="display:flex;gap:20px;flex-wrap:wrap;">
+          <div style="display:flex;align-items:center;gap:8px;font-size:14px;color:var(--fg2);">
+            <i class="fas fa-briefcase" style="color:var(--yl,#c8a84b);font-size:15px;"></i>Full-time & Part-time Roles
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;font-size:14px;color:var(--fg2);">
+            <i class="fas fa-map-marker-alt" style="color:var(--yl,#c8a84b);font-size:15px;"></i>Pan Maharashtra
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;font-size:14px;color:var(--fg2);">
+            <i class="fas fa-medal" style="color:var(--yl,#c8a84b);font-size:15px;"></i>Veterans Welcome
+          </div>
+        </div>
+        <a href="#apply" class="btn-yl" style="margin-top:6px;">Apply Now <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="career-form-section" id="apply">
+  <div class="wrap">
+ 
+    <!-- HEADER -->
+    <div class="cf-header csr">
+      <div class="cf-header-left">
+        <span class="s-label">Apply Now</span>
+        <h2>Send Us Your <span>Application</span></h2>
+      </div>
+     
+    </div>
+ 
+    <!-- FORM CARD -->
+    <div class="cf-card csr cd1">
+      <form id="careerForm">
+  <input type="hidden" name="access_key" value="cf66e0ae-00e8-46eb-9620-dd3fe628cdd4">
+  <input type="hidden" name="subject" value="Career Application — Maha-Sainik Canteen">
+  <input type="hidden" name="from_name" value="Maha-Sainik Canteen Careers">
+
+  <!-- Row 1: Name, Phone, Email -->
+  <div class="cf-row">
+    <div class="cf-group csr cd1">
+      <label>Full Name *</label>
+      <input type="text" name="name" placeholder="Your full name" required>
+    </div>
+    <div class="cf-group csr cd2">
+      <label>Phone Number *</label>
+      <input type="tel" name="phone" placeholder="+91 XXXXX XXXXX" required>
+    </div>
+    <div class="cf-group csr cd3">
+      <label>Email Address *</label>
+      <input type="email" name="email" placeholder="you@email.com" required>
+    </div>
+  </div>
+
+  <!-- Row 2: Role, Location -->
+  <div class="cf-row-2">
+    <div class="cf-group csr cd1">
+      <label>Role Applying For *</label>
+      <input type="text" name="role" placeholder="Job role applying for" required>
+    </div>
+    <div class="cf-group csr cd2">
+      <label>Current Location *</label>
+      <input type="text" name="location" placeholder="City, District" required>
+    </div>
+  </div>
+
+  <!-- Row 3: Experience -->
+  <div class="cf-upload-row">
+    <div class="cf-group csr cd2">
+      <label>Experience</label>
+      <select name="experience">
+        <option value="">-- Years of experience --</option>
+        <option>Fresher (0–1 yr)</option>
+        <option>1–3 Years</option>
+        <option>3–5 Years</option>
+        <option>5+ Years</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Bottom: note + submit -->
+  <div class="cf-bottom">
+    <p class="cf-note csr cd3">
+      <i class="fas fa-lock"></i>
+      Your information is completely confidential and will only be reviewed by our HR team.
+    </p>
+    <button type="submit" class="cf-submit csr cd4">
+      Submit Application <i class="fas fa-arrow-right"></i>
+    </button>
+  </div>
+
+</form>
+    </div>
+ 
+  </div>
+</section>
+
+<footer>
+  <footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="index.html" class="logo" style="margin-bottom:18px;">
+          <div class="logo-icon"><i class="fas fa-shield-halved"></i></div>
+          <div class="logo-words">
+            <span class="l1" style="color:#fff;">Maha-Sainik</span>
+            <span class="l2" style="color:var(--yl);">Canteen Network</span>
+          </div>
+        </a>
+        <p>Empowering ex-servicemen and Agniveers with a proven retail business model, bringing organized grocery retail to Maharashtra's talukas and semi-urban areas.</p>
+        <span class="foot-tagline">"Trusted Shopping, Guaranteed Savings"</span> <div class="foot-social">
+          <a href="#" class="soc-btn"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="soc-btn"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="soc-btn"><i class="fab fa-youtube"></i></a>
+          <a href="https://wa.me/918657585282" class="soc-btn"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        
+      </div>
+      <div class="foot-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="founder.html">Founder</a></li>
+          <li><a href="team.html">Our Team</a></li>
+          <li><a href="contact.html">Register</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Our Services</h4>
+        <ul>
+          <li><a href="#">Store Setup & Design</a></li>
+          <li><a href="#">Subsidy Documentation</a></li>
+          <li><a href="#">Hands-On Training</a></li>
+          <li><a href="#">Supply Chain</a></li>
+          <li><a href="#">Ongoing Mentorship</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Office Working Hours</h4>
+        <ul class="foot-hours">
+          <li><span>Monday– Saturday </span><span> 10am – 6pm</span></li>
+          
+          <li><span>Sunday</span><span>Closed</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Maha-Sainik Canteen Network. All Rights Reserved.</span>
+      <span>Serving the Nation Through Enterprise | <a href="privacy-policy.html">Privacy Policy</a></span>
+    </div>
+  </div>
+</footer>
+</footer>
+<a href="tel:+918657585282" id="btt">
+  <i class="fas fa-phone"></i>
+</a>
+<script src="js/main.js"></script>
+</body>
+</html>

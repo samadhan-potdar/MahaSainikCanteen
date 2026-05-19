@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maha-Sainik Canteen | Trusted Shopping, Guaranteed Savings</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="assets/image/fevicon sainik.svg" rel="icon">
+  <link href="assets/image/fevicon sainik.svg" rel="apple-touch-icon">
+</head>
+
+
+<script>
+  const videoIframe = document.querySelector('.vid-frame iframe');
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        // user scrolled to video — unmute
+        videoIframe.contentWindow.postMessage(
+          JSON.stringify({ type: 'player:unmute' }), '*'
+        );
+      } else {
+        // user scrolled away — mute
+        videoIframe.contentWindow.postMessage(
+          JSON.stringify({ type: 'player:mute' }), '*'
+        );
+      }
+    });
+  }, {
+    threshold: 0.5 // 50% of video must be visible to unmute
+  });
+
+  observer.observe(videoIframe);
+</script>
+<body>
+
+
+
+<!-- hidden Google element -->
+<div id="google_translate_element" style="display:none;"></div>
+
+<script>
+/* 1 — init Google Translate */
+function googleTranslateElementInit() {
+  new google.translate.TranslateElement({
+    pageLanguage: 'en',
+    includedLanguages: 'en,mr,hi',
+    autoDisplay: false
+  }, 'google_translate_element');
+}
+
+/* 2 — wait for Google combo to be ready, then switch */
+function doTranslate(lang) {
+  if (lang === 'en') {
+    /* clear cookie and reload to restore English */
+    document.cookie = 'googtrans=/en/en; path=/';
+    document.cookie = 'googtrans=/en/en; path=/; domain=.' + location.hostname;
+    location.reload();
+    return;
+  }
+
+  /* poll every 100ms until Google's internal combo is ready */
+  var attempts = 0;
+  var interval = setInterval(function () {
+    var combo = document.querySelector('.goog-te-combo');
+    if (combo) {
+      clearInterval(interval);
+      combo.value = lang;
+      combo.dispatchEvent(new Event('change'));
+    }
+    attempts++;
+    if (attempts > 50) clearInterval(interval); /* stop after 5s */
+  }, 100);
+}
+</script>
+
+<!-- 3 — load Google Translate -->
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="tb-items">
+      <span><i class="fas fa-globe"></i>www.mahasainikcanteen.com</span>
+      <div class="tb-divider"></div>
+      <span><i class="fas fa-envelope"></i>info@mahasainikcanteen.com</span>
+      <div class="tb-divider"></div>
+      <span><i class="fas fa-phone"></i>+91 86575 85282</span>
+      
+    
+      <div class="tb-divider"></div>
+      <a href="https://wa.me/918657585282" target="_blank">
+        <i class="fab fa-whatsapp"></i>WhatsApp
+      </a>
+      <div class="tb-divider"></div>
+      <a href="contact.html">
+        <i class="fas fa-star"></i>Register Now →
+      </a>
+      <div class="tb-divider"></div>
+
+      <!-- TRANSLATE — inline with everything else -->
+      <div class="tb-translate">
+        <i class="fas fa-language"></i>
+        <select id="langSelect" onchange="doTranslate(this.value)">
+          <option value="en">English</option>
+          <option value="mr">मराठी</option>
+          <option value="hi">हिन्दी</option>
+        </select>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<header class="navbar" style="position:sticky;top:0;">
+  <div class="wrap">
+    <nav class="nav-inner">
+     <a href="index.html" class="logo d-flex align-items-center">
+          <img src="assets/image/home/sainik logo (1).png" alt="">
+          
+        </a>
+      <ul class="nav-menu">
+        <li class="active"><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li>
+          <a href="index.html#ecosystem">Services <i class="fas fa-chevron-down" style="font-size:9px;margin-left:3px;"></i></a>
+          <ul class="drop">
+            <li><a href="agniveer.html">For Ex-servicemen</a></li>
+            <li><a href="brands.html">For Brands & Distributors</a></li>
+            <li><a href="customer.html">For Customers</a></li>
+          </ul>
+        </li>
+        <li><a href="founder.html">Founder</a></li>
+        <li><a href="team.html">Team</a></li>
+       
+        <li><a href="team.html#career">Career</a></li>
+         <li><a href="contact.html">Contact US</a></li>
+      </ul>
+    <a href="javascript:void(0)" id="brochureBtn" class="nav-cta">
+  <i class="fas fa-download" style="margin-right:6px;font-size:14px;"></i>Download Brochure
+</a>
+    <button class="hamburger" id="ham"><span></span><span></span><span></span></button>
+    </nav>
+    <nav class="mobile-nav" id="mobileNav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="founder.html">Founder</a>
+      <a href="index.html#ecosystem">Services</a>
+      <a href="team.html">Team</a>
+      <a href="contact.html">Contact & Register</a>
+       <a href="team.html#career">Career</a>
+       
+    </nav>
+  </div>
+</header>
+
+<!-- ══════════ HERO ══════════ -->
+<section class="hero">
+  <!-- Slide 1 -->
+  <div class="hero-slide active">
+    <img class="hero-bg" src="assets/image/home/Hero 1main.jpg" alt="Supermarket">
+    <div class="hero-diagonal"></div>
+    <!-- <div class="hero-content">
+      <div class="wrap">
+        <div class="hero-text">
+          <span class="hero-eyebrow">Self-Employment Initiative for Veterans</span>
+          <h1 class="hero-h1">Trusted Shopping,<br><em>Guaranteed Savings</em></h1>
+          <p class="hero-p">India's first organized Mini-Supermarket franchise network run by honoured veterans — bringing quality FMCG products, honest prices and military discipline to every taluka.</p>
+          <div class="hero-actions">
+            <a href="about.html" class="btn-yl">Explore Initiative <i class="fas fa-arrow-right"></i></a>
+            <a href="contact.html" class="btn-outline">Register as Franchisee</a>
+          </div>
+        </div>
+      </div>
+    </div> -->
+  </div>
+  <!-- Slide 2 -->
+  <div class="hero-slide">
+    <img class="hero-bg" src="assets/image/home/Hero out (1).jpg" alt="Grocery">
+    <div class="hero-diagonal"></div>
+    <div class="hero-content">
+      <div class="wrap">
+        <div class="hero-text">
+          <h1 class="hero-h1">A Soldier's Journey<br><em>Into Business.</em></h1>
+          <!-- <p class="hero-p">A soldier's journey doesn't end at retirement. It transforms — into entrepreneurship, into leadership.</p> -->
+          <div class="hero-actions">
+            <a href="#about" class="btn-yl">Know More <i class="fas fa-arrow-right"></i></a>
+           
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Slide 3 -->
+  <div class="hero-slide">
+    <img class="hero-bg" src="assets/image/home/Hero three.jpg" alt="Military">
+    <div class="hero-diagonal"></div>
+    <div class="hero-content">
+      <div class="wrap">
+        <div class="hero-text">
+          <h1 class="hero-h1">Your Own Store,<br><em>Our Supply Support</em></h1>
+          <!-- <p class="hero-p">More than 4000 SKUs, 1000+ brands serving unlimited customers with our centralized supply.</p> -->
+          <div class="hero-actions">
+            <a href="contact.html" class="btn-yl">Start Your Journey <i class="fas fa-arrow-right"></i></a>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-slide">
+    <img class="hero-bg" src="assets/image/home/Hero four.jpg" alt="Supermarket">
+    <div class="hero-diagonal"></div>
+    <div class="hero-content">
+      <div class="wrap">
+        <div class="hero-text">
+          <h1 class="hero-h1"> <span>          </span>   <br>    <br>   <br> Journey from National Service<br><em>to Public Service.</em></h1>
+          <!-- <p class="hero-p">More than 2,000 stores across Maharashtra — and future plan to expand in pan-India. Get best quality item's from Maha-Sainik Canteen.</p> -->
+          <div class="hero-actions">
+            <a href="contact.html" class="btn-yl">Register Now <i class="fas fa-arrow-right"></i></a>
+           
+          </div>
+        </div>
+      </div>
+    </div> 
+  </div>
+
+  <!-- Controls -->
+  <div class="scroll-hint"><span>Scroll</span><i class="fas fa-chevron-down"></i></div>
+  <div class="hero-dots">
+    <div class="hero-dot on" data-idx="0"></div>
+    <div class="hero-dot" data-idx="1"></div>
+    <div class="hero-dot" data-idx="2"></div>
+  </div>
+  <div class="hero-nav">
+    <button class="hero-nav-btn" id="hPrev"><i class="fas fa-chevron-left"></i></button>
+    <button class="hero-nav-btn" id="hNext"><i class="fas fa-chevron-right"></i></button>
+  </div>
+
+  
+</section>
+
+
+
+
+<!-- ══════════ STATS ══════════ -->
+<div class="stats-band">
+  <div class="wrap">
+    <div class="stats-grid">
+      <div class="stat-card sr sr-d1">
+        <div class="icon-wrap"><img src="assets/image/icon/stat12.svg" alt="Store Icon" class="stat-icon"> </div><span class="num" data-target="2000" data-suffix="+">0</span><span class="lbl">Target Stores</span></div>
+      <div class="stat-card sr sr-d2">
+         <div class="icon-wrap"><img src="assets/image/icon/stat112.svg" alt="Store Icon" class="stat-icon"> </div><span class="num" data-target="25" data-suffix="M+">0</span><span class="lbl">Targeted Customers</span></div>
+      <div class="stat-card sr sr-d3">
+         <div class="icon-wrap"><img src="assets/image/icon/stat14.svg" alt="Store Icon" class="stat-icon"> </div><span class="num" data-target="36" >0</span><span class="lbl">Districts Across Maharashtra </span></div>
+      <div class="stat-card sr sr-d4">
+         <div class="icon-wrap"><img src="assets/image/icon/stat144.svg" alt="Store Icon" class="stat-icon"> </div><span class="num" data-target="4500" data-suffix="+">0</span><span class="lbl">SKUs with Centralized Supply</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- VIDEO SECTION -->
+<section class="vid-section" id="video">
+  <div class="vid-frame-wrap">
+
+    <!-- header now inside the green band -->
+    <div class="wrap">
+      <div class="vid-header sr">
+        <span class="s-label light">Our Story</span>
+        <h2 class="s-title" style="color:#fff;">See Maha-Sainik Canteen <span style="color:var(--yl)"> In Action</span></h2>
+        <p class="s-desc" style="margin:0 auto;color:rgba(255,255,255,0.7);">A soldier's journey into business — watch how Maha-Sainik Canteen is transforming lives across Maharashtra.</p>
+      </div>
+    </div>
+
+    <div class="vid-frame">
+      <iframe
+        loading="lazy"
+        title="Maha-Sainik Canteen — Our Story"
+        src="https://play.gumlet.io/embed/6a0c8ecfff8745c01b4f8fbe?background=false&autoplay=false&loop=true&disable_player_controls=false"
+        referrerpolicy="origin"
+        allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture; fullscreen; clipboard-write"
+        style="border:none;">
+      </iframe>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════ ABOUT ══════════ -->
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-collage sr left">
+        <div class="ac-img tall">
+          <img src="assets/image/abtGallery/deskop1.jpeg" alt="Canteen interior">
+        </div>
+        <div class="ac-img">
+          <img src="assets/image/abtGallery/storeIn.jpeg" alt="Family shopping">
+        </div>
+        <div class="ac-img">
+          <img src="assets/image/abtGallery/storeIN3.jpeg" alt="Warehouse delivery">
+        </div>
+      </div>
+      <div class="sr right">
+        <span class="s-label">About US</span>
+        <h2 class="s-title">A Maha-Sainik Canteen Owned by a <span>Proud Veteran</span></h2>
+        <div class="about-quote-box">
+          <p>"A store that gives the common man the best quality at lowest prices — owned by a proud ex-serviceman."</p>
+        </div>
+        <p>Maha Sainik Canteen is an organized and efficiently managed supermarket network, designed specifically for ex-servicemen,
+           Agniveers, and women self-help groups from ex-servicemen families. The network aims to establish over 2,000+ supermarkets, supported by a strong supply chain system consisting of approximately 6 central warehouses and around 25 district-level distribution centers to ensure smooth and efficient operations.
+          
+          </p>
+        <div class="feat-grid"></div>
+        <a href="about.html" class="btn-yl">Learn More <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- VISION MISSION VALUES -->
+<section class="section section-cream">
+  <div class="wrap">
+    <div class="s-head-center sr" style="margin-bottom:52px;">
+      <span class="s-label">Our Direction</span>
+      <h2 class="s-title">Vision, Mission & <span>Values</span></h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px;">
+      <div style="background:var(--fg);border-radius:10px;padding:36px;color:#fff;" class="sr sr-d1">
+        <div style="width:52px;height:52px;border-radius:50%;background:rgba(245,225,0,.12);border:2px solid rgba(245,225,0,.3);display:flex;align-items:center;justify-content:center;margin-bottom:20px;"><i class="fas fa-eye" style="color:var(--yl);font-size:20px;"></i></div>
+        <h3 style="font-family:var(--ff-head);font-size:24px;color:var(--white);margin-bottom:12px;">Vision</h3>
+        <p style="font-family:var(--ff-head);font-style:italic;font-size:16px;color:var(--yl2);margin-bottom:12px;">"To become the first-choice supermarket in every market we enter."</p>
+        <p style="font-size:14.5px;color:rgba(255,255,255,.6);line-height:1.75;">Our goal is not just to open stores. Our aim is to have a Maha-Sainik Canteen supermarket in every corner of Maharashtra — where ex-servicemen get the opportunity to become entrepreneurs, where customers are drawn in by the assurance of quality and the confidence of honest pricing. It will be a reliable source of income for ex-servicemen and will raise their dignity in society. To fulfil this dream, we work as a collaborative partner and guide alongside every supermarket — not merely as a supplier of goods.</p>
+      </div>
+      <div style="background:var(--fg2);border-radius:10px;padding:36px;color:#fff;" class="sr sr-d2">
+        <div style="width:52px;height:52px;border-radius:50%;background:rgba(245,225,0,.12);border:2px solid rgba(245,225,0,.3);display:flex;align-items:center;justify-content:center;margin-bottom:20px;"><i class="fas fa-bullseye" style="color:var(--yl);font-size:20px;"></i></div>
+        <h3 style="font-family:var(--ff-head);font-size:24px;color:var(--white);margin-bottom:12px;">Mission</h3>
+        <p style="font-family:var(--ff-head);font-style:italic;font-size:16px;color:var(--yl2);margin-bottom:12px;">"To provide a business opportunity for every ex-serviceman and Agniveer, savings for every customer, and employment for rural communities."</p>
+        <p style="font-size:14.5px;color:rgba(255,255,255,.6);line-height:1.75;">To create business opportunities for every ex-serviceman, savings in every purchase for customers, and employment opportunities for thousands in rural areas. Every person who has served in the Indian Armed Forces deserves the chance to become an entrepreneur after retirement and continue serving the nation through public service. Every customer who walks in with trust deserves quality products at affordable prices with significant savings.</p>
+      </div>
+      <div style="background:var(--fg3);border-radius:10px;padding:36px;color:#fff;" class="sr sr-d3">
+        <div style="width:52px;height:52px;border-radius:50%;background:rgba(245,225,0,.12);border:2px solid rgba(245,225,0,.3);display:flex;align-items:center;justify-content:center;margin-bottom:20px;"><i class="fas fa-star" style="color:var(--yl);font-size:20px;"></i></div>
+        <h3 style="font-family:var(--ff-head);font-size:24px;color:var(--white);margin-bottom:12px;">Values</h3>
+        <p style="font-family:var(--ff-head);font-style:italic;font-size:16px;color:var(--yl2);margin-bottom:12px;">"We take responsibility in our work and maintain the trust of our partners alongside our customers."</p>
+        <p style="font-size:14.5px;color:rgba(255,255,255,.6);line-height:1.75;">Honesty, discipline, and the spirit of service are the core values of the military — and these are equally the soul of our business. We maintain complete transparency with supermarket owners and customers alike — in every matter, whether it concerns the quality of goods, financial dealings, or timely delivery of products. Every agreement is put in writing and every commitment is honoured without exception. Our promise to ourselves is that our partners will never be let down.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- BRANDS -->
+<section class="brands">
+  <div class="container">
+    <div class="brands-header reveal">
+      <p >Trusted by Leading Brands</p>
+      <h3>Strong Brand Alignment Across FMCG, Food, Personal Care & Household</h3>
+    </div>
+  </div>
+  <div class="brands-track-wrap">
+    <div class="brands-track">
+      <span class="brand-logo">Hindustan Unilever</span>
+      <span class="brand-logo">P&G</span>
+      <span class="brand-logo">Dabur</span>
+      <span class="brand-logo">Parle</span>
+      <span class="brand-logo">ITC</span>
+      <span class="brand-logo">Everest</span>
+      <span class="brand-logo">Tata Salt</span>
+      <span class="brand-logo">Nestlé</span>
+      <span class="brand-logo">Britannia</span>
+      <span class="brand-logo">Vicco</span>
+      <span class="brand-logo">Reckitt</span>
+      <span class="brand-logo">Johnson & Johnson</span>
+      <span class="brand-logo">Colgate</span>
+      <span class="brand-logo">Girnar</span>
+      <span class="brand-logo">Pillsbury</span>
+      <span class="brand-logo">Maggi</span>
+      <span class="brand-logo">Gemini</span>
+      <span class="brand-logo">Nescafé</span>
+      <!-- Duplicate for seamless scroll -->
+      <span class="brand-logo">Hindustan Unilever</span>
+      <span class="brand-logo">P&G</span>
+      <span class="brand-logo">Dabur</span>
+      <span class="brand-logo">Parle</span>
+      <span class="brand-logo">ITC</span>
+      <span class="brand-logo">Everest</span>
+      <span class="brand-logo">Tata Salt</span>
+      <span class="brand-logo">Nestlé</span>
+      <span class="brand-logo">Britannia</span>
+      <span class="brand-logo">Vicco</span>
+      <span class="brand-logo">Reckitt</span>
+      <span class="brand-logo">Johnson & Johnson</span>
+      <span class="brand-logo">Colgate</span>
+      <span class="brand-logo">Girnar</span>
+      <span class="brand-logo">Pillsbury</span>
+      <span class="brand-logo">Maggi</span>
+      <span class="brand-logo">Gemini</span>
+      <span class="brand-logo">Nescafé</span>
+    </div>
+  </div>
+</section>
+
+<section class="eco-section" id="ecosystem">
+  <div class="wrap">
+ 
+    <!-- ── HEADER ── -->
+    <div class="eco-header">
+ 
+      <!-- LEFT: label + title + pills -->
+      <div class="eco-header-left eco-sr left">
+        <span class="s-label">Our Ecosystem</span>
+        <h2>Three Pillars of the<br><span>Canteen Network</span></h2>
+        <div class="eco-pill-row">
+          <div class="eco-pill"><i class="fas fa-shield-halved"></i>Veteran-Owned</div>
+          <div class="eco-pill"><i class="fas fa-boxes-stacked"></i>Brand-Stocked</div>
+          <div class="eco-pill"><i class="fas fa-users"></i>Customer-Served</div>
+        </div>
+      </div>
+ 
+      <!-- RIGHT: paragraph only, vertically centred opposite the title -->
+      <div class="eco-header-right eco-sr right">
+        <p>Maha-Sainik Canteen is not just a store — it is a complete ecosystem connecting veterans who own, brands that supply, and customers that benefit. Every pillar strengthens the other.</p>
+      </div>
+ 
+    </div>
+ 
+    <!-- ── THREE CARDS ── -->
+    <div class="eco-grid">
+ 
+      <!-- CARD 1 — PARTNERS -->
+      <div class="eco-card card-partners eco-sr ed1">
+        <div class="eco-card-topbar"></div>
+        <div class="eco-card-head">
+          <div class="eco-card-icon"><i class="fas fa-shield-halved"></i></div>
+          <div class="eco-card-head-text">
+            <span class="eco-card-tag">Store Owners</span>
+            <h3>Ex-Servicemen<br>& Agniveers</h3>
+          </div>
+        </div>
+        <div class="eco-card-body">
+          <p>Our Maha-Sainik Canteen owners are honoured veterans and Agniveers who bring military discipline, community trust, and unstoppable commitment to every store they run.</p>
+          <a href="agniveer.html" class="eco-cta">Become a Partner <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+ 
+      <!-- CARD 2 — SUPPLIERS -->
+      <div class="eco-card card-suppliers eco-sr ed2">
+        <div class="eco-card-topbar"></div>
+        <div class="eco-card-head" >
+          <div class="eco-card-icon"><i class="fas fa-boxes-stacked"></i></div>
+          <div class="eco-card-head-text">
+            <span class="eco-card-tag">Brand & Supply Partners</span>
+            <h3>Brands, Distributors<br>& Vendors</h3>
+          </div>
+        </div>
+        <div class="eco-card-body">
+          <p>We give brands and distributors a single structured gateway into Maharashtra's semi-urban market — 2,000 stores, 4500 SKUs, and centralized supply chain.</p>
+          <a href="brands.html" class="eco-cta">Become a Supplier <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+ 
+      <!-- CARD 3 — CUSTOMERS -->
+      <div class="eco-card card-customers eco-sr ed3">
+        <div class="eco-card-topbar"></div>
+        <div class="eco-card-head" >
+          <div class="eco-card-icon"><i class="fas fa-users"></i></div>
+          <div class="eco-card-head-text">
+            <span class="eco-card-tag">The Customers</span>
+            <h3>Everyday Families<br>& Shoppers</h3>
+          </div>
+        </div>
+        <div class="eco-card-body">
+          <p>Millions of ordinary families in Maharashtra's talukas finally get quality brands, lowest prices, and a clean shopping with organized retail experience close to home.</p>
+          <a href="customer.html" class="eco-cta">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+ 
+    </div>
+ 
+  
+ 
+  </div>
+</section>
+<!-- END ECOSYSTEM SECTION -->
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ================================================================
+  SECTION 1 — MAHARASHTRA NETWORK MAP
+================================================================ -->
+<section class="map-section" id="network">
+  <div class="wrap">
+
+    <div class="map-layout">
+
+      <!-- ── TEXT COLUMN ── -->
+      <div class="map-text-col">
+        <div class="sr2 left">
+          <span class="s-label light">Our Reach</span>
+          <h2 class="s-title light">Growing Across <span>All 36 Districts</span> of Maharashtra</h2>
+          <p class="map-intro">The Maha-Sainik Canteen network is rolling out across every district of Maharashtra, planting veteran-owned mini-supermarkets in talukas that organized retail has never reached.</p>
+        </div>
+
+        <!-- District tags -->
+        <div class="district-tags sr2 d1">
+          <div class="dtag phase1"><i class="fas fa-circle"></i>Pune Rural</div> 
+          <div class="dtag phase1"><i class="fas fa-circle"></i>Panvel</div>
+          <div class="dtag phase1"><i class="fas fa-circle"></i>Kolhapur</div>
+          <div class="dtag phase1"><i class="fas fa-circle"></i>Sangli</div>
+          <div class="dtag phase1"><i class="fas fa-circle"></i>Satara</div>
+          <div class="dtag"><i class="fas fa-circle"></i>Nashik</div>
+          <div class="dtag"><i class="fas fa-circle"></i>Chatrapati Sambhaji Nagar</div>
+          <div class="dtag"><i class="fas fa-circle"></i>Ahilyanagar</div>
+          <div class="dtag"><i class="fas fa-circle"></i>Latur</div>
+          <div class="dtag"><i class="fas fa-circle"></i>Nagpur</div>
+          <div class="dtag"><i class="fas fa-circle"></i>Amravati</div>
+          <div class="dtag"><i class="fas fa-circle"></i>Jalgaon</div>
+          <div class="dtag"><i class="fas fa-circle"></i>+ 24 More</div>
+        </div>
+
+        <!-- Rollout phases -->
+        <div class="rollout-strip sr2 d2">
+          <h4>Rollout Timeline - Growing together</h4>
+          <div class="rollout-phases">
+            <div class="rph">
+              <div class="rph-dot done"><i class="fas fa-check" style="font-size:12px;"></i></div>
+              <div class="rph-label bright">Phase 1</div>
+              <div class="rph-sub"></div>
+            </div>
+            <div class="rph">
+              <div class="rph-dot active">72</div>
+              <div class="rph-label bright">Phase 2</div>
+              <div class="rph-sub"></div>
+            </div>
+            <div class="rph">
+              <div class="rph-dot soon">500</div>
+              <div class="rph-label">Phase 3</div>
+              <div class="rph-sub"></div>
+            </div>
+            <div class="rph">
+              <div class="rph-dot soon">2K</div>
+              <div class="rph-label">Phase 4</div>
+              <div class="rph-sub"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Network stats -->
+        <div class="net-stats sr2 d3">
+          <div class="nstat">
+            <span class="nn" data-target2="2000" data-sfx="+">0</span>
+            <span class="nl">Target Stores</span>
+          </div>
+          <div class="nstat">
+            <span class="nn" data-target2="36" data-sfx="">0</span>
+            <span class="nl">Districts</span>
+          </div>
+          <div class="nstat">
+            <span class="nn" data-target2="25" data-sfx="M+">0</span>
+            <span class="nl">Consumers</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── MAP COLUMN ── -->
+      <div class="map-visual-col sr2 right">
+
+        <!-- Floating "2000+" badge -->
+        <div class="map-badge">
+          <span class="big">2000</span>
+          <span class="sm">Stores<br>Target</span>
+        </div>
+
+        <div class="map-frame">
+          <!-- map maha  -->
+          <img
+            class="maha-map-img"
+            src="assets/image/map maha (1).png"
+            alt="Maharashtra Map — Maha-Sainik Canteen Store Network"
+          >
+
+          <!-- Location pins — positions are % of the map image dimensions -->
+          <!-- Adjust top/left % values after you swap in your final map image -->
+          <div class="map-pins">
+            <!-- Phase 1 — Active (yellow) -->
+            <div class="mpin p1" style="left:26%;top:85%;">
+              <div class="mpin-label">Kolhapur</div>
+              <div class="mpin-line"></div>
+              <div class="mpin-dot"></div>
+            </div>
+            <div class="mpin p1" style="left:28%;top:80%;">
+              <div class="mpin-label">Sangli</div>
+              <div class="mpin-line"></div>
+              <div class="mpin-dot"></div>
+            </div>
+            <div class="mpin p1" style="left:26%;top:68%;">
+              <div class="mpin-label">Satara</div>
+              <div class="mpin-line"></div>
+              <div class="mpin-dot"></div>
+            </div>
+            <div class="mpin p1" style="left:17%;top:51%;">
+              <div class="mpin-label">Panvel</div>
+              <div class="mpin-line"></div>
+              <div class="mpin-dot"></div>
+            </div>
+            <div class="mpin p1" style="left:24%;top:56%;">
+              <div class="mpin-label">Pune</div>
+              <div class="mpin-line"></div>
+              <div class="mpin-dot"></div>
+            </div>
+            <!-- Phase 2 — Upcoming (green) -->
+            <div class="mpin p2" style="left:27%;top:32%;">
+              <div class="mpin-label">Nashik</div>
+              <div class="mpin-line"></div>
+              <div class="mpin-dot"></div>
+            </div>
+            
+            <div class="mpin p2" style="left:50%;top:54%;">
+              <div class="mpin-label">Latur</div>
+              <div class="mpin-line"></div>
+              <div class="mpin-dot"></div>
+            </div>
+            <div class="mpin p2" style="left:40%;top:34%;">
+              <div class="mpin-label">Chatrapati Sambhaji Nagar</div>
+              <div class="mpin-line"></div>
+              <div class="mpin-dot"></div>
+            </div>
+            <div class="mpin p2" style="left:30%;top:48%;">
+              <div class="mpin-label">Ahilyanagar</div>
+              <div class="mpin-line"></div>
+              <div class="mpin-dot"></div>
+            </div>
+            <!-- Phase 3 — Future (grey) -->
+            <div class="mpin p3" style="left:73%;top:26%;">
+              <div class="mpin-label">Nagpur</div>
+              <div class="mpin-line"></div>
+              <div class="mpin-dot"></div>
+            </div>
+            <div class="mpin p3" style="left:60%;top:20%;">
+              <div class="mpin-label">Amravati</div>
+              <div class="mpin-line"></div>
+              <div class="mpin-dot"></div>
+            </div>
+            <div class="mpin p3" style="left:38%;top:19%;">
+              <div class="mpin-label">Jalgaon</div>
+              <div class="mpin-line"></div>
+              <div class="mpin-dot"></div>
+            </div>
+          </div>
+
+          <!-- Bottom caption bar -->
+          <div class="map-caption-bar">
+            <div class="mcb-left">Coverage target: <strong>All 36 districts</strong> within 12–16 months</div>
+            <div class="mcb-legend">
+              <div class="leg-item"><div class="leg-dot" style="background:var(--yl);"></div>Phase 1 Active</div>
+              <div class="leg-item"><div class="leg-dot" style="background:var(--fg5);"></div>Phase 2 Rollout</div>
+              <div class="leg-item"><div class="leg-dot" style="background:rgba(255,255,255,.3);"></div>Phase 3 Upcoming</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /map-layout -->
+  </div><!-- /wrap -->
+</section>
+<!-- END SECTION 1 -->
+
+
+
+
+
+<!-- ══════════ VIDEO ══════════ -->
+<!-- <section class="video-section">
+  <img class="video-bg" src="assets/image/abtGallery/storeIN2.jpeg" alt="Video background">
+  <div class="video-overlay">
+    <div class="video-caption">
+      <span class="s-label light" style="justify-content:center;margin-bottom:12px;">Watch Our Story</span>
+      <h3>See How Maha-Sainik Canteen<br>Empowers Veterans</h3>
+    </div>
+    <button class="play-btn" id="playBtn"><i class="fas fa-play"></i></button>
+  </div>
+</section> -->
+
+<!-- ══════════ GALLERY ══════════ -->
+<section class="section section-cream" id="gallery">
+  <div class="wrap">
+    <div class="s-head-center sr" style="margin-bottom:48px;">
+      <span class="s-label">Gallery</span>
+      <h2 class="s-title">A Look Inside Our <span>Canteen Network</span></h2>
+      <p class="s-desc">Clean, organized, well-stocked stores bringing organized retail to every taluka of Maharashtra.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="g-item tall sr sr-d1">
+        <img src="assets/image/abtGallery/deskop1.jpeg" alt="Store aisle">
+        <div class="g-overlay"><i class="fas fa-expand"></i></div>
+      </div>
+      <div class="g-item sr sr-d2">
+        <img src="assets/image/abtGallery/storeIn.jpeg" alt="Grocery shelves">
+        <div class="g-overlay"><i class="fas fa-expand"></i></div>
+      </div>
+      <div class="g-item sr sr-d3">
+        <img src="assets/image/abtGallery/storeIN2.jpeg" alt="Store interior">
+        <div class="g-overlay"><i class="fas fa-expand"></i></div>
+      </div>
+      <div class="g-item wide sr sr-d2">
+        <img src="assets/image/abtGallery/storeIN3.jpeg" alt="Family shopping">
+        <div class="g-overlay"><i class="fas fa-expand"></i></div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ SUPPLY CHAIN ══════════ -->
+<section class="section section-dark">
+  <div class="wrap">
+    <div class="s-head-center sr" style="margin-bottom:0;">
+      <span class="s-label light">Supply Chain</span>
+      <h2 class="s-title light">From Manufacturer to <span>End Customer</span></h2>
+      <p class="s-desc light">Less layers. Lower cost. Faster reach.</p>
+    </div>
+    <div class="chain-steps">
+      <div class="cstep sr sr-d1">
+        <div class="cs-circle">01</div>
+        <i class="fas fa-chevron-right cs-arrow"></i>
+        <h4>Top Leading Brands</h4>
+        <p>Direct bulk purchase from top brands & manufacturers</p>
+      </div>
+      <div class="cstep sr sr-d2">
+        <div class="cs-circle">02</div>
+        <i class="fas fa-chevron-right cs-arrow"></i>
+        <h4>Central Warehouse</h4>
+        <p> 6 central warehouses planned across Maharashtra</p>
+      </div>
+      <div class="cstep sr sr-d3">
+        <div class="cs-circle">03</div>
+        <i class="fas fa-chevron-right cs-arrow"></i>
+        <h4>Maha-Sainik Hubs</h4>
+        <p>Taluka & district-level distribution centres</p>
+      </div>
+      <div class="cstep sr sr-d4">
+        <div class="cs-circle">04</div>
+        <i class="fas fa-chevron-right cs-arrow"></i>
+        <h4>Weekly Delivery</h4>
+        <p>weekly delivery directly to your store</p>
+      </div>
+      <div class="cstep sr sr-d4" style="transition-delay:.5s;">
+        <div class="cs-circle">05</div>
+        <h4>End Customer</h4>
+        <p>Prices always lower than the local market</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ TESTIMONIALS ══════════ -->
+<section class="section section-cream">
+  <div class="wrap">
+    <div class="s-head-center sr" style="margin-bottom:48px;">
+      <span class="s-label">Testimonials</span>
+      <h2 class="s-title">Words from Our <span>Community</span></h2>
+    </div>
+    <div class="testi-wrap sr">
+      <div class="testi-track" id="testiTrack">
+        <div class="testi-slide">
+          <div class="testi-card">
+            <div class="testi-photo">
+              <div class="t-name">Anand</div>
+              <div class="t-role">Ex-Serviceman, Kolhapur</div>
+              <div class="t-stars">★★★★★</div>
+            </div>
+            <div class="testi-body">
+              <span class="big-q2">"</span>
+              <p class="t-text">Maha-Sainik Canteen gave me back my dignity after retirement. The setup support, the subsidy help, the training — everything was handled professionally. This is exactly what veterans need — a real business, not charity.</p>
+            </div>
+          </div>
+        </div>
+        <div class="testi-slide">
+          <div class="testi-card">
+            <div class="testi-photo">
+              <div class="t-name">Priya Desai</div>
+              <div class="t-role">Regular Customer, Panvel</div>
+              <div class="t-stars">★★★★★</div>
+            </div>
+            <div class="testi-body">
+              <span class="big-q2">"</span>
+              <p class="t-text">We used to travel 15 km to the city for quality groceries. Now Maha-Sainik Canteen is right here in our taluka — clean, organized, with all major brands at prices even lower than the city.</p>
+            </div>
+          </div>
+        </div>
+        <div class="testi-slide">
+          <div class="testi-card">
+            <div class="testi-photo">
+              <div class="t-name">Sandeep</div>
+              <div class="t-role">Ex-Servicemen, Panvel</div>
+              <div class="t-stars">★★★★★</div>
+            </div>
+            <div class="testi-body">
+              <span class="big-q2">"</span>
+              <p class="t-text">I was worried about what to do after my service. Maha-Sainik Canteen team offered me a clear path — a real business, full training, and a supply chain I could rely on. The team treated me like family, not just a customer.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-ctrls">
+      <button class="t-btn" id="tPrev"><i class="fas fa-arrow-left"></i></button>
+      <div class="t-dots">
+        <div class="t-dot on"></div>
+        <div class="t-dot"></div>
+        <div class="t-dot"></div>
+      </div>
+      <button class="t-btn" id="tNext"><i class="fas fa-arrow-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ CTA REGISTER ══════════ -->
+<section class="cta-band" id="register">
+  <div class="wrap">
+    <div class="cta-inner">
+      <span class="s-label light" style="justify-content:center;margin-bottom:14px;">Join the Network</span>
+      <h2>Ready to Open Your Own <span>Maha-Sainik Canteen?</span></h2>
+      <p>Leave your details and our team will contact you very shortly with complete information on eligibility, subsidy, and the next steps.</p>
+      <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:8px;">
+      <a href="contact.html" class="btn-yl">Register Now <i class="fas fa-arrow-right"></i></a>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ CONTACT STRIP ══════════ -->
+<section class="contact-strip">
+  <div class="wrap">
+    <div class="contact-strip-grid">
+      <div class="ci-card sr sr-d1">
+        <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+        <div class="ci-text"><h4>Our Location</h4><p>Unit No. 7, 2nd Floor, The Centrium,</p> <p>Phoenix Market City, L.B.S. Road,</p> <p>Kurla (West), Mumbai – 400070</p></div>
+      </div>
+      <div class="ci-card sr sr-d2">
+        <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+        <div class="ci-text"><h4>Email Us</h4><a href="mailto:info@mahasainikcanteen.com">info@mahasainikcanteen.com</a><a href="mailto:sales@mahasainikcanteen.com">sales@mahasainikcanteen.com</a></div>
+      </div>
+      <div class="ci-card sr sr-d3">
+        <div class="ci-icon"><i class="fas fa-phone-alt"></i></div>
+        <div class="ci-text"><h4>Call / WhatsApp</h4><a href="tel:+9186575 85282">+91 86575 85282</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="index.html" class="logo" style="margin-bottom:18px;">
+          <div class="logo-icon"><i class="fas fa-shield-halved"></i></div>
+          <div class="logo-words">
+            <span class="l1" style="color:#fff;">Maha-Sainik</span>
+            <span class="l2" style="color:var(--yl);">Canteen Network</span>
+          </div>
+        </a>
+        <p>Empowering ex-servicemen and Agniveers with a proven retail business model, bringing organized grocery retail to Maharashtra's talukas and semi-urban areas.</p>
+        <span class="foot-tagline">"Trusted Shopping, Guaranteed Savings"</span> <div class="foot-social">
+          <a href="#" class="soc-btn"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="soc-btn"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="soc-btn"><i class="fab fa-youtube"></i></a>
+          <a href="https://wa.me/918657585282" class="soc-btn"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        
+      </div>
+      <div class="foot-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="founder.html">Founder</a></li>
+          <li><a href="team.html">Our Team</a></li>
+          <li><a href="contact.html">Register</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Our Services</h4>
+        <ul>
+          <li><a href="#">Store Setup & Design</a></li>
+          <li><a href="#">Subsidy Documentation</a></li>
+          <li><a href="#">Hands-On Training</a></li>
+          <li><a href="#">Supply Chain</a></li>
+          <li><a href="#">Ongoing Mentorship</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Office Working Hours</h4>
+        <ul class="foot-hours">
+          <li><span>Monday– Saturday </span><span> 10am – 6pm</span></li>
+          
+          <li><span>Sunday</span><span>Closed</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Maha-Sainik Canteen Network. All Rights Reserved.</span>
+      <span>Serving the Nation Through Enterprise | <a href="privacy-policy.html">Privacy Policy</a></span>
+    </div>
+  </div>
+</footer>
+
+<a href="tel:+918657585282" id="btt">
+  <i class="fas fa-phone"></i>
+</a>
+
+<!-- VIDEO MODAL -->
+<div class="video-modal" id="videoModal">
+  <div class="video-modal-inner">
+    <div class="vm-close" id="vmClose"><i class="fas fa-times"></i></div>
+    <iframe id="videoFrame" src="" allowfullscreen></iframe>
+  </div>
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <span class="lb-close" id="lbClose"><i class="fas fa-times"></i></span>
+  <img class="lb-img" id="lbImg" src="" alt="Gallery image">
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

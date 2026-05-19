@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact & Register | Maha-Sainik Canteen</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="assets/image/fevicon sainik.svg" rel="icon">
+  <link href="assets/image/fevicon sainik.svg" rel="apple-touch-icon">
+</head>
+<body>
+
+  
+
+<!-- TOP BAR -->
+
+<!-- hidden Google element -->
+<div id="google_translate_element" style="display:none;"></div>
+
+<script>
+/* 1 — init Google Translate */
+function googleTranslateElementInit() {
+  new google.translate.TranslateElement({
+    pageLanguage: 'en',
+    includedLanguages: 'en,mr,hi',
+    autoDisplay: false
+  }, 'google_translate_element');
+}
+
+/* 2 — wait for Google combo to be ready, then switch */
+function doTranslate(lang) {
+  if (lang === 'en') {
+    /* clear cookie and reload to restore English */
+    document.cookie = 'googtrans=/en/en; path=/';
+    document.cookie = 'googtrans=/en/en; path=/; domain=.' + location.hostname;
+    location.reload();
+    return;
+  }
+
+  /* poll every 100ms until Google's internal combo is ready */
+  var attempts = 0;
+  var interval = setInterval(function () {
+    var combo = document.querySelector('.goog-te-combo');
+    if (combo) {
+      clearInterval(interval);
+      combo.value = lang;
+      combo.dispatchEvent(new Event('change'));
+    }
+    attempts++;
+    if (attempts > 50) clearInterval(interval); /* stop after 5s */
+  }, 100);
+}
+</script>
+
+<!-- 3 — load Google Translate -->
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="tb-items">
+      <span><i class="fas fa-globe"></i>www.mahasainikcanteen.com</span>
+      <div class="tb-divider"></div>
+      <span><i class="fas fa-envelope"></i>info@mahasainikcanteen.com</span>
+      <div class="tb-divider"></div>
+      <span><i class="fas fa-phone"></i>+91 86575 85282</span>
+      
+    
+      <div class="tb-divider"></div>
+      <a href="https://wa.me/918657585282" target="_blank">
+        <i class="fab fa-whatsapp"></i>WhatsApp
+      </a>
+      <div class="tb-divider"></div>
+      <a href="contact.html">
+        <i class="fas fa-star"></i>Register Now →
+      </a>
+      <div class="tb-divider"></div>
+
+      <!-- TRANSLATE — inline with everything else -->
+      <div class="tb-translate">
+        <i class="fas fa-language"></i>
+        <select id="langSelect" onchange="doTranslate(this.value)">
+          <option value="en">English</option>
+          <option value="mr">मराठी</option>
+          <option value="hi">हिन्दी</option>
+        </select>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<header class="navbar" style="position:sticky;top:0;">
+  <div class="wrap">
+    <nav class="nav-inner">
+     <a href="index.html" class="logo d-flex align-items-center">
+          <img src="assets/image/home/sainik logo (1).png" alt="">
+          
+        </a>
+      <ul class="nav-menu">
+        <li ><a href="index.html">Home</a></li>
+        <li ><a href="about.html">About</a></li>
+        <li>
+          <a href="index.html#ecosystem">Services <i class="fas fa-chevron-down" style="font-size:9px;margin-left:3px;"></i></a>
+          <ul class="drop">
+            <li><a href="agniveer.html">For Ex-servicemen</a></li>
+            <li><a href="brands.html">For Brands & Distributors</a></li>
+            <li><a href="customer.html">For Customers</a></li>
+          </ul>
+        </li>
+        <li><a href="founder.html">Founder</a></li>
+        <li><a href="team.html">Team</a></li>
+       
+        <li><a href="team.html#career">Career</a></li>
+         <li class="active"><a href="contact.html">Contact US</a></li>
+      </ul>
+    <a href="javascript:void(0)" id="brochureBtn" class="nav-cta">
+  <i class="fas fa-download" style="margin-right:6px;font-size:14px;"></i>Download Brochure
+</a>
+    <button class="hamburger" id="ham"><span></span><span></span><span></span></button>
+    </nav>
+    <nav class="mobile-nav" id="mobileNav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="founder.html">Founder</a>
+      <a href="index.html#ecosystem">Services</a>
+      <a href="team.html">Team</a>
+      <a href="contact.html">Contact & Register</a>
+       <a href="team.html#career">Career</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="wrap"><div class="page-hero-text">
+    <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Contact & Register</span></div>
+    <h1>Get in <span>Touch With Us</span></h1>
+  </div></div>
+</section>
+
+<!-- CONTACT MAIN -->
+<section class="section">
+  <div class="wrap">
+    <div class="contact-grid-pg">
+      <!-- FORM -->
+      <div class="contact-form-wrap sr left">
+        <h3>Register Your Interest</h3>
+        <p style="font-size:14.5px;color:var(--text3);margin-bottom:28px;line-height:1.7;">Fill out the form below and our team will contact you soon with complete information on eligibility, subsidy options, and the next steps. <strong>Initial inquiry is completely free.</strong></p>
+        <form id="contactForm">
+  <input type="hidden" name="access_key" value="09654170-87fc-41b2-a9c6-676e0f016afb">
+  <input type="hidden" name="subject" value="Franchise Inquiry — Maha-Sainik Canteen">
+  <input type="hidden" name="from_name" value="Maha-Sainik Canteen Website">
+
+  <div class="form-row">
+    <div class="form-group">
+      <label>Full Name *</label>
+      <input type="text" name="name" placeholder="Your full name" required>
+    </div>
+    <div class="form-group">
+      <label>Phone Number *</label>
+      <input type="tel" name="phone" placeholder="+91 XXXXX XXXXX" required>
+    </div>
+  </div>
+  <div class="form-row">
+    <div class="form-group">
+      <label>Email Address</label>
+      <input type="email" name="email" placeholder="your@email.com">
+    </div>
+    <div class="form-group">
+      <label>Full Address *</label>
+      <input type="text" name="address" placeholder="e.g. Kolhapur, Sangli..." required>
+    </div>
+  </div>
+  <div class="form-group">
+    <label>Military Background *</label>
+    <select name="military_background" required>
+      <option value="">-- Select your category --</option>
+      <option>Ex-Serviceman (Army)</option>
+      <option>Ex-Serviceman (Navy)</option>
+      <option>Ex-Serviceman (Air Force)</option>
+      <option>Agniveer</option>
+      <option>War Widow</option>
+      <option>Immediate Family Member of Veteran</option>
+      <option>Other</option>
+    </select>
+  </div>
+  <div class="form-group">
+    <label>Available Capital (approx)</label>
+    <select name="available_capital">
+      <option value="">-- Select range --</option>
+      <option>₹1–2 Lakh</option>
+      <option>₹2–4 Lakh</option>
+      <option>₹4–6 Lakh</option>
+      <option>₹6 Lakh+</option>
+    </select>
+  </div>
+  <div class="form-group">
+    <label>Your Message / Questions</label>
+    <textarea name="message" placeholder="Tell us about your interest, location, available space, or any questions you have..."></textarea>
+  </div>
+  <button type="submit" class="btn-submit">Send Message &amp; Register Interest</button>
+  <p style="font-size:12px;color:var(--text3);margin-top:14px;text-align:center;">The information is completely confidential. We will never share your details with third parties.</p>
+</form>
+      </div>
+
+      <!-- INFO SIDE -->
+      <div class="sr right">
+        <span class="s-label">Contact Details</span>
+        <h2 class="s-title" style="font-size:30px;margin-bottom:24px;">We Are Here <span>to Help</span></h2>
+        <div class="ci-big-card">
+          <div class="ci-big-item">
+            <div class="ci-big-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="ci-big-text"><h5>Our Office</h5><p>Unit No. 7, 2nd Floor, The Centrium,</p> <p>Phoenix Market City, L.B.S. Road,</p> <p>Kurla (West), Mumbai – 400070</p></div>
+          </div>
+          <div class="ci-big-item">
+            <div class="ci-big-icon"><i class="fas fa-phone-alt"></i></div>
+            <div class="ci-big-text"><h5>Phone / WhatsApp</h5><a href="tel:+918657585282">+91 86575 85282</a></div>
+          </div>
+          <div class="ci-big-item">
+            <div class="ci-big-icon"><i class="fas fa-envelope"></i></div>
+            <div class="ci-big-text"><h5>Email</h5><a href="mailto:info@mahasainikcanteen.com">info@mahasainikcanteen.com</a><a href="mailto:sales@mahasainikcanteen.com">sales@mahasainikcanteen.com</a></div>
+          </div>
+          <div class="ci-big-item" style="margin-bottom:0;">
+            <div class="ci-big-icon"><i class="fas fa-clock"></i></div>
+            <div class="ci-big-text"><h5>Office Hours</h5><p>Monday – Saturday: 10:00 AM – 6:00 PM</p><p>Sunday: Closed</p></div>
+          </div>
+        </div>
+
+        <!-- Eligibility Box -->
+        <div class="eligi-box" style="margin-bottom:24px;">
+          <h4>Eligibility Checklist</h4>
+          <ul>
+            <li>Ex-serviceman, Agniveer, war widow, or immediate family (spouse/child)</li>
+            <li>Age between 25 and 45 years</li>
+            <li>Valid discharge certificate or Agniveer certificate</li>
+            <li>Aadhar card + address proof + bank account</li>
+            <li>Minimum ₹2–3 lakh own capital available</li>
+            <li>Suitable business location (own or rented, main market area)</li>
+            <li>Full commitment to operate the store personally</li>
+          </ul>
+        </div>
+
+        <!-- 8-Step Process -->
+        <div style="background:var(--cream);border-radius:10px;padding:28px;">
+          <h4 style="font-size:16px;font-weight:700;color:var(--fg);margin-bottom:16px;">8-Step Registration Process</h4>
+          <div style="display:flex;flex-direction:column;gap:10px;">
+            <div style="display:flex;align-items:flex-start;gap:12px;font-size:13.5px;color:var(--text2);"><span style="min-width:26px;height:26px;border-radius:50%;background:var(--yl);color:var(--fg);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:11px;flex-shrink:0;">1</span><span><strong>Initial Registration</strong> — Support team will guide you on call</span></div>
+            <div style="display:flex;align-items:flex-start;gap:12px;font-size:13.5px;color:var(--text2);"><span style="min-width:26px;height:26px;border-radius:50%;background:var(--yl);color:var(--fg);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:11px;flex-shrink:0;">2</span><span><strong>Eligibility Assessment</strong> — Our team verifies your documents</span></div>
+            <div style="display:flex;align-items:flex-start;gap:12px;font-size:13.5px;color:var(--text2);"><span style="min-width:26px;height:26px;border-radius:50%;background:var(--yl);color:var(--fg);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:11px;flex-shrink:0;">3</span><span><strong>Location Analysis</strong> — On-ground feasibility check</span></div>
+            <div style="display:flex;align-items:flex-start;gap:12px;font-size:13.5px;color:var(--text2);"><span style="min-width:26px;height:26px;border-radius:50%;background:var(--yl);color:var(--fg);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:11px;flex-shrink:0;">4</span><span><strong>Project Report & Subsidy</strong> — Team will guide for loan application</span></div>
+            <div style="display:flex;align-items:flex-start;gap:12px;font-size:13.5px;color:var(--text2);"><span style="min-width:26px;height:26px;border-radius:50%;background:var(--yl);color:var(--fg);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:11px;flex-shrink:0;">5</span><span><strong>Store Setup</strong> — Our team will support and give vendor details</span></div>
+            <div style="display:flex;align-items:flex-start;gap:12px;font-size:13.5px;color:var(--text2);"><span style="min-width:26px;height:26px;border-radius:50%;background:var(--yl);color:var(--fg);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:11px;flex-shrink:0;">6</span><span><strong>Training</strong> — Hands-on operations training</span></div>
+            <div style="display:flex;align-items:flex-start;gap:12px;font-size:13.5px;color:var(--text2);"><span style="min-width:26px;height:26px;border-radius:50%;background:var(--yl);color:var(--fg);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:11px;flex-shrink:0;">7</span><span><strong>Store Launch</strong> — Official opening & ongoing supply support</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAP -->
+<div style="width:100%;height:380px;background:var(--fg2);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;">
+<iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3770.4847312988886!2d72.8889774!3d19.0863795!2m3!1f0!2f0!2f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c887efb78b9f%3A0x9f9dc99c3119470a!2sPhoenix%20Marketcity!5e0!3m2!1sen!2sin!4v1778061766484!5m2!1sen!2sin"
+    width="100%"
+    height="380"
+    style="border:0; filter:saturate(.7) brightness(.75);"
+    allowfullscreen=""
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+  <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:var(--yl);color:var(--fg);padding:12px 24px;border-radius:4px;font-weight:700;font-size:14px;letter-spacing:1px;pointer-events:none;">Kurla West, Mumbai</div>
+</div>
+
+<footer>
+  <footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="index.html" class="logo" style="margin-bottom:18px;">
+          <div class="logo-icon"><i class="fas fa-shield-halved"></i></div>
+          <div class="logo-words">
+            <span class="l1" style="color:#fff;">Maha-Sainik</span>
+            <span class="l2" style="color:var(--yl);">Canteen Network</span>
+          </div>
+        </a>
+        <p>Empowering ex-servicemen and Agniveers with a proven retail business model, bringing organized grocery retail to Maharashtra's talukas and semi-urban areas.</p>
+        <span class="foot-tagline">"Trusted Shopping, Guaranteed Savings"</span> <div class="foot-social">
+          <a href="#" class="soc-btn"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="soc-btn"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="soc-btn"><i class="fab fa-youtube"></i></a>
+          <a href="https://wa.me/918657585282" class="soc-btn"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        
+      </div>
+      <div class="foot-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="founder.html">Founder</a></li>
+          <li><a href="team.html">Our Team</a></li>
+          <li><a href="contact.html">Register</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Our Services</h4>
+        <ul>
+          <li><a href="#">Store Setup & Design</a></li>
+          <li><a href="#">Subsidy Documentation</a></li>
+          <li><a href="#">Hands-On Training</a></li>
+          <li><a href="#">Supply Chain</a></li>
+          <li><a href="#">Ongoing Mentorship</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Office Working Hours</h4>
+        <ul class="foot-hours">
+          <li><span>Monday– Saturday </span><span> 10am – 6pm</span></li>
+          
+          <li><span>Sunday</span><span>Closed</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Maha-Sainik Canteen Network. All Rights Reserved.</span>
+      <span>Serving the Nation Through Enterprise | <a href="privacy-policy.html">Privacy Policy</a></span>
+    </div>
+  </div>
+</footer>
+</footer>
+<a href="tel:+918657585282" id="btt">
+  <i class="fas fa-phone"></i>
+</a>
+<script src="js/main.js"></script>
+</body>
+</html>

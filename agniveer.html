@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Ex-Servicemen | Maha-Sainik Canteen</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="assets/image/fevicon sainik.svg" rel="icon">
+<style>
+
+  /* ── FRANCHISE HERO ── */
+  .franchise-hero {
+    position: relative;
+    background: var(--green, #1a4a2e);
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+  }
+  .franchise-hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url('assets/image/home/hero-bg.jpg') center/cover no-repeat;
+    opacity: 0.18;
+  }
+  .franchise-hero::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    right: 0;
+    height: 80px;
+    background: var(--white, #fff);
+    clip-path: ellipse(55% 100% at 50% 100%);
+  }
+  .franchise-hero .wrap { position: relative; z-index: 2; }
+  .fh-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 48px;
+    padding: 80px 0 100px;
+  }
+  .fh-text .breadcrumb { margin-bottom: 18px; }
+  .fh-text .s-label {
+  margin-bottom: 14px;
+  font-size: 18px !important;  /* bigger label */
+  letter-spacing: 1px;
+}
+
+  .fh-text h1 {
+  font-family: var(--ff-head);
+  font-size: clamp(26px, 3.8vw, 42px); /* reduced from clamp(34px, 5vw, 54px) */
+  color: #fff;
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+  .fh-text h1 span { color: var(--yl, #c8a84b); }
+  .fh-text p {
+    color: rgba(255,255,255,0.78);
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 480px;
+    margin-bottom: 32px;
+  }
+  .fh-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+  .btn-outline-yl {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 13px 28px;
+    border: 2px solid var(--yl, #c8a84b);
+    color: var(--yl, #c8a84b);
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 14px;
+    text-decoration: none;
+    transition: all .25s;
+  }
+  .btn-outline-yl:hover { background: var(--yl); color: var(--fg); }
+
+
+
+  .fh-img {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(0,0,0,0.3);
+  width: 100%;
+  height: 350px;
+}
+.fh-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+
+  /* hero right badges */
+  .fh-badges {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  .fh-badge {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.14);
+    border-radius: 14px;
+    padding: 22px 18px;
+    text-align: center;
+    backdrop-filter: blur(6px);
+  }
+  .fh-badge i { font-size: 26px; color: var(--yl, #c8a84b); margin-bottom: 10px; display: block; }
+  .fh-badge strong { display: block; font-family: var(--ff-head); font-size: 22px; color: #fff; line-height: 1; }
+  .fh-badge span { font-size: 12px; color: rgba(255,255,255,0.6); letter-spacing: .8px; text-transform: uppercase; margin-top: 4px; display: block; }
+
+  /* ── HOW IT WORKS ── */
+  .steps-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    margin-top: 48px;
+    position: relative;
+  }
+  .steps-grid::before {
+    content: '';
+    position: absolute;
+    top: 36px;
+    left: 12%;
+    right: 12%;
+    height: 2px;
+    background: var(--yl, #c8a84b);
+    z-index: 0;
+  }
+  .step-card {
+    text-align: center;
+    padding: 0 20px;
+    position: relative;
+    z-index: 1;
+  }
+  .step-num {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: var(--yl, #c8a84b);
+    color: var(--fg);
+    font-family: var(--ff-head);
+    font-size: 26px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    position: relative;
+    box-shadow: 0 4px 18px rgba(200,168,75,0.35);
+  }
+  .step-card h4 {
+    font-family: var(--ff-head);
+    font-size: 17px;
+    color: var(--fg);
+    margin: 0 0 10px;
+  }
+  .step-card p {
+    font-size: 14px;
+    color: var(--fg2);
+    line-height: 1.7;
+    margin: 0;
+  }
+  .step-icon {
+    font-size: 20px;
+    color: var(--green, #1a4a2e);
+    margin-bottom: 6px;
+    display: block;
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    .steps-grid { grid-template-columns: repeat(2, 1fr); gap: 32px; }
+    .steps-grid::before { display: none; }
+  }
+  @media (max-width: 768px) {
+    .fh-inner { grid-template-columns: 1fr; padding: 60px 0 80px; gap: 36px; }
+    .fh-badges { grid-template-columns: repeat(4, 1fr); gap: 10px; }
+    .fh-badge { padding: 14px 10px; }
+    .fh-badge strong { font-size: 18px; }
+  }
+  @media (max-width: 480px) {
+    .fh-badges { grid-template-columns: repeat(2, 1fr); }
+    .steps-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+
+
+<!-- TOP BAR -->
+
+<!-- hidden Google element -->
+<div id="google_translate_element" style="display:none;"></div>
+
+<script>
+/* 1 — init Google Translate */
+function googleTranslateElementInit() {
+  new google.translate.TranslateElement({
+    pageLanguage: 'en',
+    includedLanguages: 'en,mr,hi',
+    autoDisplay: false
+  }, 'google_translate_element');
+}
+
+/* 2 — wait for Google combo to be ready, then switch */
+function doTranslate(lang) {
+  if (lang === 'en') {
+    /* clear cookie and reload to restore English */
+    document.cookie = 'googtrans=/en/en; path=/';
+    document.cookie = 'googtrans=/en/en; path=/; domain=.' + location.hostname;
+    location.reload();
+    return;
+  }
+
+  /* poll every 100ms until Google's internal combo is ready */
+  var attempts = 0;
+  var interval = setInterval(function () {
+    var combo = document.querySelector('.goog-te-combo');
+    if (combo) {
+      clearInterval(interval);
+      combo.value = lang;
+      combo.dispatchEvent(new Event('change'));
+    }
+    attempts++;
+    if (attempts > 50) clearInterval(interval); /* stop after 5s */
+  }, 100);
+}
+</script>
+
+<!-- 3 — load Google Translate -->
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="tb-items">
+      <span><i class="fas fa-globe"></i>www.mahasainikcanteen.com</span>
+      <div class="tb-divider"></div>
+      <span><i class="fas fa-envelope"></i>info@mahasainikcanteen.com</span>
+      <div class="tb-divider"></div>
+      <span><i class="fas fa-phone"></i>+91 86575 85282</span>
+      <div class="tb-divider"></div>
+    
+      <div class="tb-divider"></div>
+      <a href="https://wa.me/918657585282" target="_blank">
+        <i class="fab fa-whatsapp"></i>WhatsApp
+      </a>
+      <div class="tb-divider"></div>
+      <a href="contact.html">
+        <i class="fas fa-star"></i>Register Now →
+      </a>
+      <div class="tb-divider"></div>
+
+      <!-- TRANSLATE — inline with everything else -->
+      <div class="tb-translate">
+        <i class="fas fa-language"></i>
+        <select id="langSelect" onchange="doTranslate(this.value)">
+          <option value="en">English</option>
+          <option value="mr">मराठी</option>
+          <option value="hi">हिन्दी</option>
+        </select>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<header class="navbar" style="position:sticky;top:0;">
+  <div class="wrap">
+    <nav class="nav-inner">
+     <a href="index.html" class="logo d-flex align-items-center">
+          <img src="assets/image/home/sainik logo (1).png" alt="">
+          
+        </a>
+      <ul class="nav-menu">
+        <li ><a href="index.html">Home</a></li>
+        <li ><a href="about.html">About</a></li>
+        <li class="active">
+          <a href="index.html#ecosystem">Services <i class="fas fa-chevron-down" style="font-size:9px;margin-left:3px;"></i></a>
+          <ul class="drop">
+            <li><a href="agniveer.html">For Ex-servicemen</a></li>
+            <li><a href="brands.html">For Brands & Distributors</a></li>
+            <li><a href="customer.html">For Customers</a></li>
+          </ul>
+        </li>
+        <li><a href="founder.html">Founder</a></li>
+        <li><a href="team.html">Team</a></li>
+       
+        <li><a href="team.html#career">Career</a></li>
+         <li><a href="contact.html">Contact US</a></li>
+      </ul>
+    <a href="javascript:void(0)" id="brochureBtn" class="nav-cta">
+  <i class="fas fa-download" style="margin-right:6px;font-size:14px;"></i>Download Brochure
+</a>
+    <button class="hamburger" id="ham"><span></span><span></span><span></span></button>
+    </nav>
+    <nav class="mobile-nav" id="mobileNav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="founder.html">Founder</a>
+      <a href="index.html#ecosystem">Services</a>
+      <a href="team.html">Team</a>
+      <a href="contact.html">Contact & Register</a>
+       <a href="team.html#career">Career</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ══════════ HERO ══════════ -->
+<section class="franchise-hero">
+  <div class="wrap">
+    <div class="fh-inner">
+
+      <!-- Left: Text -->
+      <div class="fh-text">
+        <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>For Ex-Servicemen</span></div>
+        <span class="s-label light">Your Second Mission</span>
+        <h1>Your Service Deserves <br><span>a Rewarding Future</span></h1>
+        <p>Turn your military discipline into a thriving retail business. Maha-Sainik Canteen gives ex-servicemen and Agniveers a proven franchise model, government subsidy support, and a trusted supply chain — everything you need to succeed.</p>
+        <div class="fh-btns">
+          <a href="contact.html" class="btn-yl">Apply for Store <i class="fas fa-arrow-right"></i></a>
+          <a href="https://wa.me/918657585282" target="_blank" class="btn-outline-yl"><i class="fab fa-whatsapp"></i> Talk to Us</a>
+        </div>
+      </div>
+
+      <!-- Right: Stat badges -->
+      <!-- Right: Image -->
+<div class="fh-img sr sr-d2">
+  <img src="assets/image/home/Hero out (1).jpg" alt="Ex-Serviceman Store Owner">
+</div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ HOW TO OPEN YOUR STORE ══════════ -->
+
+<!-- ══════════ SERVICES ══════════ -->
+<section class="section section-cream" id="services">
+  <div class="wrap">
+    <div class="s-head-center sr" style="margin-bottom:52px;">
+      <span class="s-label">What We Offer</span>
+      <h2 class="s-title">Complete Business <span>Framework</span></h2>
+      <p class="s-desc">We don't just give you a store — we provide a complete ecosystem to help you succeed from day one.</p>
+    </div>
+    <div class="services-grid">
+      <div class="svc-card sr sr-d1">
+        <div class="svc-card-img">
+          <span class="svc-phase">Phase 1</span>
+          <img src="https://images.unsplash.com/photo-1604881991720-f91add269bed?w=600&q=80" alt="Store setup">
+        </div>
+        <div class="svc-body">
+          <div class="svc-num">01</div>
+          <h3>Store Setup & Branding</h3>
+<p>We guide you through the store setup process so your canteen looks professional, organized, and ready to serve from day one.</p>
+          <a href="contact.html" class="link-arr">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="svc-card sr sr-d2">
+        <div class="svc-card-img">
+          <span class="svc-phase">Phase 2</span>
+          <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&q=80" alt="Subsidy documentation">
+        </div>
+        <div class="svc-body">
+          <div class="svc-num">02</div>
+          <h3>Loan & Subsidy Support</h3>
+<p>We help you understand right scheme for your profile and guides you through the documentation and project report preparation process.</p>
+          <a href="contact.html" class="link-arr">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="svc-card sr sr-d3">
+        <div class="svc-card-img">
+          <span class="svc-phase">Phase 3</span>
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&q=80" alt="Training">
+        </div>
+        <div class="svc-body">
+          <div class="svc-num">03</div>
+          <h3>Hands-On Training</h3>
+          <p>Practical training in store operations, GST billing, inventory management, customer service and daily accounting — conducted at a live canteen.</p>
+          <a href="contact.html" class="link-arr">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="svc-card sr sr-d4">
+        <div class="svc-card-img">
+          <span class="svc-phase">Phase 4</span>
+          <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=600&q=80" alt="Supply chain">
+        </div>
+        <div class="svc-body">
+          <div class="svc-num">04</div>
+          <h3>Regular Supply & Ongoing Support</h3>
+<p> Our team stays available to guide you on inventory planning, vendor coordination, and keeping your shelves stocked with the right products.</p>
+          <a href="contact.html" class="link-arr">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ CTA ══════════ -->
+<section class="cta-band">
+  <div class="wrap"><div class="cta-inner">
+    <span class="s-label light" style="justify-content:center;margin-bottom:14px;">Take the First Step</span>
+    <h2>Ready to Start Your <span>Second Mission?</span></h2>
+    <p>Join a growing network of veteran entrepreneurs across Maharashtra. Your discipline built this nation — now let it build your future.</p>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:8px;">
+      <a href="contact.html" class="btn-yl">Apply Now <i class="fas fa-arrow-right"></i></a>
+<a href="javascript:void(0)" id="brochureBtn" class="nav-cta">
+  <i class="fas fa-download" style="margin-right:6px;font-size:14px;"></i>Download Brochure
+</a>
+  </div>
+  </div></div> 
+</section>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="index.html" class="logo" style="margin-bottom:18px;">
+          <div class="logo-icon"><i class="fas fa-shield-halved"></i></div>
+          <div class="logo-words">
+            <span class="l1" style="color:#fff;">Maha-Sainik</span>
+            <span class="l2" style="color:var(--yl);">Canteen Network</span>
+          </div>
+        </a>
+        <p>Empowering ex-servicemen and Agniveers with a proven retail business model, bringing organized grocery retail to Maharashtra's talukas and semi-urban areas.</p>
+        <span class="foot-tagline">"Trusted Shopping, Guaranteed Savings"</span> <div class="foot-social">
+          <a href="#" class="soc-btn"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="soc-btn"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="soc-btn"><i class="fab fa-youtube"></i></a>
+          <a href="https://wa.me/918657585282" class="soc-btn"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        
+      </div>
+      <div class="foot-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="founder.html">Founder</a></li>
+          <li><a href="team.html">Our Team</a></li>
+          <li><a href="contact.html">Register</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Our Services</h4>
+        <ul>
+          <li><a href="#">Store Setup & Design</a></li>
+          <li><a href="#">Subsidy Documentation</a></li>
+          <li><a href="#">Hands-On Training</a></li>
+          <li><a href="#">Supply Chain</a></li>
+          <li><a href="#">Ongoing Mentorship</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Office Working Hours</h4>
+        <ul class="foot-hours">
+          <li><span>Monday– Saturday </span><span> 10am – 6pm</span></li>
+          
+          <li><span>Sunday</span><span>Closed</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Maha-Sainik Canteen Network. All Rights Reserved.</span>
+      <span>Serving the Nation Through Enterprise | <a href="privacy-policy.html">Privacy Policy</a></span>
+    </div>
+  </div>
+</footer>
+
+<a href="tel:+918657585282" id="btt">
+  <i class="fas fa-phone"></i>
+</a>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand Partners | Maha-Sainik Canteen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=Bebas+Neue&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link href="assets/image/fevicon sainik.svg" rel="icon">
+
+<style>
+/* ── Page-specific styles ── */
+
+/* OPPORTUNITY SECTION */
+
+
+/* ── OPPORTUNITY SECTION ── */
+  /* ── FRANCHISE HERO ── */
+  /* ── BRAND HERO ── */
+.brand-hero {
+  position: relative;
+  background: var(--green, #1a4a2e);
+  min-height: 520px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+.brand-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url('assets/image/home/hero-bg.jpg') center/cover no-repeat;
+  opacity: 0.18;
+}
+.brand-hero::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  right: 0;
+  height: 80px;
+  background: var(--white, #fff);
+  clip-path: ellipse(55% 100% at 50% 100%);
+}
+.brand-hero .wrap { position: relative; z-index: 2; }
+.bh-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 48px;
+  padding: 80px 0 100px;
+}
+.bh-text .breadcrumb { margin-bottom: 18px; }
+.bh-text .s-label {
+  margin-bottom: 14px;
+  font-size: 18px !important;  /* bigger label */
+  letter-spacing: 1px;
+}
+
+.bh-text h1 {
+  font-family: var(--ff-head);
+  font-size: clamp(26px, 3.8vw, 42px); /* reduced from clamp(34px, 5vw, 54px) */
+  color: #fff;
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+.bh-text h1 span { color: var(--yl, #c8a84b); }
+.bh-text p {
+  color: rgba(255,255,255,0.78);
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 480px;
+  margin-bottom: 32px;
+}
+.bh-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+.btn-outline-yl {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 28px;
+  border: 2px solid var(--yl, #c8a84b);
+  color: var(--yl, #c8a84b);
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none;
+  transition: all .25s;
+}
+.btn-outline-yl:hover { background: var(--yl); color: var(--fg); }
+
+.bh-img {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(0,0,0,0.3);
+ width: 100%;
+  height: 380px;
+}
+.bh-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  .bh-inner { grid-template-columns: 1fr; padding: 60px 0 80px; gap: 36px; }
+}
+
+
+/* NETWORK NUMBERS */
+.network-section{
+  background:var(--fg);
+  padding:80px 0;
+  position:relative;overflow:hidden;
+}
+.network-section::before{
+  content:'';position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse 50% 70% at 0% 50%,rgba(245,225,0,.04),transparent),
+    radial-gradient(ellipse 50% 70% at 100% 50%,rgba(40,107,48,.06),transparent);
+  pointer-events:none;
+}
+.network-head{text-align:center;margin-bottom:52px;}
+.network-head .s-label{justify-content:center;}
+.net-big-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:2px;
+  background:rgba(255,255,255,.06);
+  border-radius:12px;overflow:hidden;
+  margin-bottom:32px;
+}
+.nbn{
+  background:var(--fg2);
+  padding:36px 24px;text-align:center;
+  transition:background .3s;
+}
+.nbn:hover{background:rgba(245,225,0,.07);}
+.nbn i{font-size:28px;color:var(--yl);margin-bottom:14px;display:block;}
+.nbn .nv{
+  font-family:var(--ff-disp);font-size:48px;color:var(--white);
+  line-height:1;display:block;margin-bottom:6px;
+}
+.nbn .nl{
+  font-size:11px;font-weight:700;letter-spacing:2px;
+  text-transform:uppercase;color:rgba(255,255,255,.45);
+  display:block;margin-bottom:8px;
+}
+.nbn .nd{font-size:13px;color:rgba(255,255,255,.35);line-height:1.5;}
+
+.net-sub-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:14px;
+}
+.nsub{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.07);
+  border-top:2px solid rgba(245,225,0,.4);
+  border-radius:8px;padding:20px;text-align:center;
+  transition:background .3s;
+}
+.nsub:hover{background:rgba(245,225,0,.06);}
+.nsub .sv{
+  font-family:var(--ff-disp);font-size:32px;color:var(--yl2);
+  display:block;line-height:1;margin-bottom:5px;
+}
+.nsub .sl{font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.4);}
+
+/* WHAT WE OFFER */
+.offer-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+}
+.offer-card{
+  background:var(--white);border-radius:10px;
+  padding:28px;
+  border-top:3px solid transparent;
+  border:1.5px solid var(--cream2);
+  transition:transform .35s var(--ease),box-shadow .35s,border-color .35s;
+  position:relative;overflow:hidden;
+}
+.offer-card::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:3px;
+  background:var(--yl);
+  transform:scaleX(0);transition:transform .35s var(--ease);
+  transform-origin:left;
+}
+.offer-card:hover::before{transform:scaleX(1);}
+.offer-card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 20px 52px rgba(11,31,14,.1);
+  border-color:transparent;
+}
+.offer-card-ic{
+  width:50px;height:50px;border-radius:50%;
+  background:var(--cream);
+  display:flex;align-items:center;justify-content:center;
+  margin-bottom:18px;
+  transition:background .3s;
+}
+.offer-card-ic i{font-size:20px;color:var(--fg4);}
+.offer-card:hover .offer-card-ic{background:var(--fg);}
+.offer-card:hover .offer-card-ic i{color:var(--yl);}
+.offer-card h4{
+  font-family:var(--ff-head);font-size:18px;
+  color:var(--fg);margin-bottom:10px;
+}
+.offer-card p{font-size:13.5px;color:var(--text3);line-height:1.7;}
+
+/* SUPPLY CHAIN */
+.chain-section{
+  background:var(--fg2);
+  padding:80px 0;
+  position:relative;overflow:hidden;
+}
+.chain-head{text-align:center;margin-bottom:56px;}
+.chain-head .s-label{justify-content:center;}
+
+.chain-flow{
+  display:flex;align-items:center;
+  justify-content:center;
+  gap:0;
+  position:relative;
+  flex-wrap:nowrap;
+}
+.chain-node{
+  flex:1;text-align:center;
+  padding:0 8px;
+  position:relative;
+}
+.chain-node-circle{
+  width:80px;height:80px;border-radius:50%;
+  margin:0 auto 16px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:26px;
+  border:2px solid rgba(245,225,0,.3);
+  background:rgba(255,255,255,.05);
+  transition:all .35s var(--ease);
+  position:relative;z-index:1;
+}
+.chain-node:hover .chain-node-circle{
+  background:var(--yl);border-color:var(--yl);
+}
+.chain-node:hover .chain-node-circle i{color:var(--fg);}
+.chain-node-circle i{color:var(--yl);transition:color .3s;}
+.chain-node h4{
+  font-size:13px;font-weight:700;color:var(--yl3);
+  letter-spacing:.5px;margin-bottom:6px;
+}
+.chain-node p{font-size:12px;color:rgba(255,255,255,.45);line-height:1.5;}
+
+/* connecting line between nodes */
+.chain-connector{
+  display:flex;align-items:center;
+  flex-shrink:0;padding-bottom:38px;
+  color:rgba(245,225,0,.25);font-size:22px;
+}
+
+/* benefit tags below chain */
+.chain-benefits{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:14px;
+  margin-top:44px;
+}
+.cbenefit{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.07);
+  border-radius:8px;padding:18px 16px;
+  display:flex;align-items:flex-start;gap:12px;
+}
+.cbenefit i{color:var(--yl);font-size:16px;margin-top:2px;flex-shrink:0;}
+.cbenefit p{font-size:13px;color:rgba(255,255,255,.55);line-height:1.6;}
+.cbenefit strong{color:rgba(255,255,255,.85);display:block;margin-bottom:3px;font-size:13.5px;}
+
+/* BRAND LOGOS STRIP */
+.brands-strip{
+  background:var(--cream);padding:60px 0;
+  overflow:hidden;
+}
+.brands-strip-head{text-align:center;margin-bottom:36px;}
+.brands-strip-head p{
+  font-family:var(--ff-disp);font-size:14px;
+  letter-spacing:3px;color:var(--fg4);
+  text-transform:uppercase;
+}
+.brands-strip-head h3{
+  font-family:var(--ff-head);font-size:28px;color:var(--fg);margin-top:6px;
+}
+.ticker-wrap2{overflow:hidden;position:relative;}
+.ticker-wrap2::before,.ticker-wrap2::after{
+  content:'';position:absolute;top:0;bottom:0;width:80px;z-index:2;
+}
+.ticker-wrap2::before{left:0;background:linear-gradient(to right,var(--cream),transparent);}
+.ticker-wrap2::after{right:0;background:linear-gradient(to left,var(--cream),transparent);}
+.ticker-track2{
+  display:flex;gap:48px;align-items:center;
+  animation:ticker2 24s linear infinite;width:max-content;
+}
+.ticker-track2:hover{animation-play-state:paused;}
+.brand-chip{
+  display:flex;align-items:center;gap:8px;
+  background:var(--white);border:1.5px solid var(--cream2);
+  border-radius:40px;padding:10px 20px;
+  font-size:13.5px;font-weight:700;letter-spacing:.5px;
+  color:var(--fg2);white-space:nowrap;
+  box-shadow:0 2px 12px rgba(0,0,0,.05);
+  transition:border-color .3s,color .3s;
+}
+.brand-chip i{color:var(--fg4);font-size:12px;}
+.brand-chip:hover{border-color:var(--fg4);color:var(--fg);}
+@keyframes ticker2{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+/* ENQUIRY FORM */
+.enquiry-section{padding:80px 0;background:var(--white);}
+.enquiry-grid{
+  display:grid;grid-template-columns:1fr 1.3fr;
+  gap:60px;align-items:start;
+}
+.enquiry-info{}
+.enquiry-info p{
+  font-size:15.5px;color:var(--text2);line-height:1.85;margin-bottom:28px;
+}
+.what-you-get{
+  background:var(--fg);border-radius:10px;padding:32px;
+}
+.what-you-get h4{
+  font-family:var(--ff-head);font-size:20px;color:var(--white);
+  margin-bottom:18px;
+}
+.wyg-item{
+  display:flex;align-items:flex-start;gap:12px;
+  padding:11px 0;border-bottom:1px solid rgba(255,255,255,.07);
+}
+.wyg-item:last-child{border-bottom:none;}
+.wyg-item i{color:var(--yl);font-size:13px;margin-top:3px;flex-shrink:0;}
+.wyg-item span{font-size:13.5px;color:rgba(255,255,255,.6);line-height:1.55;}
+.wyg-item strong{color:rgba(255,255,255,.9);}
+
+.enquiry-form-wrap{
+  background:var(--white);border-radius:10px;
+  padding:40px;
+  box-shadow:0 12px 48px rgba(0,0,0,.07);
+  border:1.5px solid var(--cream2);
+}
+.enquiry-form-wrap h3{
+  font-family:var(--ff-head);font-size:26px;color:var(--fg);margin-bottom:6px;
+}
+.enquiry-form-wrap > p{
+  font-size:13.5px;color:var(--text3);margin-bottom:28px;line-height:1.6;
+}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.form-group{margin-bottom:18px;}
+.form-group label{
+  display:block;font-size:11.5px;font-weight:700;
+  letter-spacing:1px;text-transform:uppercase;
+  color:var(--fg);margin-bottom:7px;
+}
+.form-group input,
+.form-group select,
+.form-group textarea{
+  width:100%;padding:12px 16px;
+  border:1.5px solid var(--cream2);border-radius:6px;
+  font-size:14px;font-family:var(--ff-body);color:var(--text2);
+  background:var(--cream);
+  transition:border-color .25s,background .25s;
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus{
+  outline:none;border-color:var(--fg4);background:var(--white);
+}
+.form-group textarea{resize:vertical;min-height:110px;}
+.btn-submit-brand{
+  width:100%;padding:15px;
+  background:var(--fg);color:var(--yl);
+  font-size:13px;font-weight:700;letter-spacing:2px;
+  text-transform:uppercase;border:2px solid var(--yl);
+  border-radius:6px;cursor:pointer;
+  transition:background .3s,color .3s;
+  font-family:var(--ff-body);
+}
+.btn-submit-brand:hover{background:var(--yl);color:var(--fg);}
+.form-note{
+  font-size:11.5px;color:var(--text3);
+  text-align:center;margin-top:12px;line-height:1.6;
+}
+
+/* scroll reveal */
+.bsr{opacity:0;transform:translateY(30px);transition:opacity .7s var(--ease-out),transform .7s var(--ease-out);}
+.bsr.left{transform:translateX(-30px);}
+.bsr.right{transform:translateX(30px);}
+.bsr.vis{opacity:1;transform:none;}
+.bd1{transition-delay:.08s;} .bd2{transition-delay:.16s;}
+.bd3{transition-delay:.24s;} .bd4{transition-delay:.32s;}
+.bd5{transition-delay:.40s;} .bd6{transition-delay:.48s;}
+
+/* responsive */
+@media(max-width:960px){
+  .opp-grid,.enquiry-grid{grid-template-columns:1fr;}
+  .offer-grid{grid-template-columns:1fr 1fr;}
+  .net-big-grid{grid-template-columns:1fr 1fr;}
+  .net-sub-grid{grid-template-columns:1fr 1fr;}
+  .chain-benefits{grid-template-columns:1fr 1fr;}
+  .gap-cards{grid-template-columns:1fr;}
+}
+@media(max-width:600px){
+  .offer-grid{grid-template-columns:1fr;}
+  .chain-flow{flex-direction:column;align-items:center;}
+  .chain-connector{transform:rotate(90deg);padding:0 0 0 0;margin:8px 0;}
+  .chain-benefits{grid-template-columns:1fr;}
+  .net-big-grid{grid-template-columns:1fr;}
+  .net-sub-grid{grid-template-columns:1fr 1fr;}
+  .form-row{grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+
+
+
+<!-- TOP BAR -->
+
+<!-- hidden Google element -->
+<div id="google_translate_element" style="display:none;"></div>
+
+<script>
+/* 1 — init Google Translate */
+function googleTranslateElementInit() {
+  new google.translate.TranslateElement({
+    pageLanguage: 'en',
+    includedLanguages: 'en,mr,hi',
+    autoDisplay: false
+  }, 'google_translate_element');
+}
+
+/* 2 — wait for Google combo to be ready, then switch */
+function doTranslate(lang) {
+  if (lang === 'en') {
+    /* clear cookie and reload to restore English */
+    document.cookie = 'googtrans=/en/en; path=/';
+    document.cookie = 'googtrans=/en/en; path=/; domain=.' + location.hostname;
+    location.reload();
+    return;
+  }
+
+  /* poll every 100ms until Google's internal combo is ready */
+  var attempts = 0;
+  var interval = setInterval(function () {
+    var combo = document.querySelector('.goog-te-combo');
+    if (combo) {
+      clearInterval(interval);
+      combo.value = lang;
+      combo.dispatchEvent(new Event('change'));
+    }
+    attempts++;
+    if (attempts > 50) clearInterval(interval); /* stop after 5s */
+  }, 100);
+}
+</script>
+
+<!-- 3 — load Google Translate -->
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="tb-items">
+      <span><i class="fas fa-globe"></i>www.mahasainikcanteen.com</span>
+      <div class="tb-divider"></div>
+      <span><i class="fas fa-envelope"></i>info@mahasainikcanteen.com</span>
+      <div class="tb-divider"></div>
+      <span><i class="fas fa-phone"></i>+91 86575 85282</span>
+      <div class="tb-divider"></div>
+    
+      <div class="tb-divider"></div>
+      <a href="https://wa.me/918657585282" target="_blank">
+        <i class="fab fa-whatsapp"></i>WhatsApp
+      </a>
+      <div class="tb-divider"></div>
+      <a href="contact.html">
+        <i class="fas fa-star"></i>Register Now →
+      </a>
+      <div class="tb-divider"></div>
+
+      <!-- TRANSLATE — inline with everything else -->
+      <div class="tb-translate">
+        <i class="fas fa-language"></i>
+        <select id="langSelect" onchange="doTranslate(this.value)">
+          <option value="en">English</option>
+          <option value="mr">मराठी</option>
+          <option value="hi">हिन्दी</option>
+        </select>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<header class="navbar" style="position:sticky;top:0;">
+  <div class="wrap">
+    <nav class="nav-inner">
+     <a href="index.html" class="logo d-flex align-items-center">
+          <img src="assets/image/home/sainik logo (1).png" alt="">
+          
+        </a>
+      <ul class="nav-menu">
+        <li ><a href="index.html">Home</a></li>
+        <li ><a href="about.html">About</a></li>
+        <li class="active">
+          <a href="index.html#ecosystem">Services <i class="fas fa-chevron-down" style="font-size:9px;margin-left:3px;"></i></a>
+          <ul class="drop">
+            <li><a href="agniveer.html">For Ex-servicemen</a></li>
+            <li><a href="brands.html">For Brands & Distributors</a></li>
+            <li><a href="customer.html">For Customers</a></li>
+          </ul>
+        </li>
+        <li><a href="founder.html">Founder</a></li>
+        <li><a href="team.html">Team</a></li>
+       
+        <li><a href="team.html#career">Career</a></li>
+         <li><a href="contact.html">Contact US</a></li>
+      </ul>
+    <a href="javascript:void(0)" id="brochureBtn" class="nav-cta">
+  <i class="fas fa-download" style="margin-right:6px;font-size:14px;"></i>Download Brochure
+</a>
+    <button class="hamburger" id="ham"><span></span><span></span><span></span></button>
+    </nav>
+    <nav class="mobile-nav" id="mobileNav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="founder.html">Founder</a>
+      <a href="index.html#ecosystem">Services</a>
+      <a href="team.html">Team</a>
+      <a href="contact.html">Contact & Register</a>
+       <a href="team.html#career">Career</a>
+    </nav>
+  </div>
+</header>
+<!-- PAGE HERO -->
+
+
+<!-- ══════════ OPPORTUNITY ══════════ -->
+<!-- ══════════ BRAND HERO ══════════ -->
+ <!-- ══════════ BRAND HERO ══════════ -->
+<section class="brand-hero">
+  <div class="wrap">
+    <div class="bh-inner">
+
+      <!-- Left: Text -->
+      <div class="bh-text">
+        <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>For Brands</span></div>
+        <span class="s-label light">Brand Partnership</span>
+        <h1>Reach Deeper Into<br><span>Maharashtra's Markets</span></h1>
+        <p>Partner with Maha-Sainik Canteen and get structured, accountable access to 2,000+ organized stores across all 36 districts — through one single agreement, with real sales data and MRP discipline at every shelf.</p>
+        <div class="bh-btns">
+          <a href="#enquiry" class="btn-yl">Start a Partnership <i class="fas fa-arrow-right"></i></a>
+          <a href="https://wa.me/918657585282" target="_blank" class="btn-outline-yl"><i class="fab fa-whatsapp"></i> Talk to Us</a>
+        </div>
+      </div>
+
+      <!-- Right: Image -->
+      <div class="bh-img sr sr-d2">
+        <img src="assets/image/home/Hero three.jpg" alt="Maha-Sainik Brand Partnership">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════ BRAND LOGOS TICKER ══════════ -->
+<div class="brands-strip">
+  <div class="brands-strip-head bsr">
+    <p>Currently Aligned Brands</p>
+    <h3>Trusted by India's Leading FMCG Names</h3>
+  </div>
+  <div class="ticker-wrap2">
+    <div class="ticker-track2">
+      <div class="brand-chip"><i class="fas fa-circle-dot"></i>Hindustan Unilever</div>
+      <div class="brand-chip"><i class="fas fa-circle-dot"></i>ITC Limited</div>
+      <div class="brand-chip"><i class="fas fa-circle-dot"></i>Nestlé India</div>
+      <div class="brand-chip"><i class="fas fa-circle-dot"></i>Parle Products</div>
+      <div class="brand-chip"><i class="fas fa-circle-dot"></i>Dabur India</div>
+      <div class="brand-chip"><i class="fas fa-circle-dot"></i>Britannia</div>
+      <div class="brand-chip"><i class="fas fa-circle-dot"></i>Colgate-Palmolive</div>
+      <div class="brand-chip"><i class="fas fa-circle-dot"></i>Procter & Gamble</div>
+      <div class="brand-chip"><i class="fas fa-circle-dot"></i>Reckitt</div>
+      <div class="brand-chip"><i class="fas fa-circle-dot"></i>Tata Salt</div>
+      <div class="brand-chip"><i class="fas fa-circle-dot"></i>Everest Masala</div>
+      <div class="brand-chip"><i class="fas fa-circle-dot"></i>Maggi</div>
+      <!-- duplicate -->
+      <div class="brand-chip"><i class="fas fa-circle-dot"></i>Hindustan Unilever</div>
+      <div class="brand-chip"><i class="fas fa-circle-dot"></i>ITC Limited</div>
+      <div class="brand-chip"><i class="fas fa-circle-dot"></i>Nestlé India</div>
+      <div class="brand-chip"><i class="fas fa-circle-dot"></i>Parle Products</div>
+      <div class="brand-chip"><i class="fas fa-circle-dot"></i>Dabur India</div>
+      <div class="brand-chip"><i class="fas fa-circle-dot"></i>Britannia</div>
+      <div class="brand-chip"><i class="fas fa-circle-dot"></i>Colgate-Palmolive</div>
+      <div class="brand-chip"><i class="fas fa-circle-dot"></i>Procter & Gamble</div>
+      <div class="brand-chip"><i class="fas fa-circle-dot"></i>Reckitt</div>
+      <div class="brand-chip"><i class="fas fa-circle-dot"></i>Tata Salt</div>
+      <div class="brand-chip"><i class="fas fa-circle-dot"></i>Everest Masala</div>
+      <div class="brand-chip"><i class="fas fa-circle-dot"></i>Maggi</div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════ NETWORK IN NUMBERS ══════════ -->
+<section class="network-section" id="network">
+  <div class="wrap">
+    <div class="network-head bsr">
+      <span class="s-label light">Our Network</span>
+      <h2 class="s-title light">The Scale You Are <span>Partnering Into</span></h2>
+      <p style="font-size:15px;color:rgba(255,255,255,.55);max-width:520px;margin:0 auto;line-height:1.75;">When you partner with Maha-Sainik Canteen, you are not signing with one store — you are getting shelf presence across an entire state in a single agreement.</p>
+    </div>
+
+    <!-- Big 3 stats -->
+    <div class="net-big-grid">
+      <div class="nbn bsr bd1">
+        <i class="fas fa-store"></i>
+        <span class="nv" data-target="2000" data-suffix="+">0</span>
+        <span class="nl">Organized Stores</span>
+        <p class="nd">Veteran-owned mini-supermarkets across all 36 districts of Maharashtra</p>
+      </div>
+      <div class="nbn bsr bd2">
+        <i class="fas fa-users"></i>
+        <span class="nv" data-target="25" data-suffix="M+">0</span>
+        <span class="nl">Consumers Within Reach</span>
+        <p class="nd">Semi-urban and rural families — brand-conscious, price-sensitive, underserved</p>
+      </div>
+      <div class="nbn bsr bd3">
+        <i class="fas fa-boxes-stacked"></i>
+        <span class="nv">3000–4500</span>
+        <span class="nl">SKUs Stocked</span>
+        <p class="nd">Carefully selected products from all leading FMCG brands under one organized roof</p>
+      </div>
+    </div>
+
+    <!-- Sub stats -->
+    <div class="net-sub-grid">
+      <div class="nsub bsr bd1">
+        <span class="sv">36</span>
+        <span class="sl">Districts Covered</span>
+      </div>
+      <div class="nsub bsr bd2">
+        <span class="sv">6</span>
+        <span class="sl">Central Warehouses</span>
+      </div>
+      <div class="nsub bsr bd3">
+        <span class="sv">~25</span>
+        <span class="sl">District Distribution Hubs</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════ WHAT WE OFFER BRANDS ══════════ -->
+
+
+
+
+
+<!-- ══════════ SUPPLY CHAIN ══════════ -->
+<section class="chain-section" id="supply-chain">
+  <div class="wrap">
+    <div class="chain-head bsr">
+      <span class="s-label light">Supply Chain</span>
+      <h2 class="s-title light">How Your Product Gets From <span>Factory to Shelf</span></h2>
+      <p style="font-size:15px;color:rgba(255,255,255,.5);max-width:480px;margin:0 auto;line-height:1.75;">A lean, direct supply chain — fewer layers, faster reach, lower cost, full visibility at every step.</p>
+    </div>
+
+    <div class="chain-flow">
+      <div class="chain-node bsr bd1">
+        <div class="chain-node-circle"><i class="fas fa-industry"></i></div>
+        <h4>Your Factory / Brand</h4>
+        <p>Manufacturer or authorized distributor dispatches directly to our central warehouse</p>
+      </div>
+      <div class="chain-connector"><i class="fas fa-chevron-right"></i></div>
+      <div class="chain-node bsr bd2">
+        <div class="chain-node-circle"><i class="fas fa-warehouse"></i></div>
+        <h4>Central Warehouse</h4>
+        <p>6 central warehouses across Maharashtra manage bulk inventory and quality checks</p>
+      </div>
+      <div class="chain-connector"><i class="fas fa-chevron-right"></i></div>
+      <div class="chain-node bsr bd3">
+        <div class="chain-node-circle"><i class="fas fa-map-marker-alt"></i></div>
+        <h4>District Hubs</h4>
+        <p>~25 district-level distribution centres ensure last-mile reach to every taluka</p>
+      </div>
+      <div class="chain-connector"><i class="fas fa-chevron-right"></i></div>
+      <div class="chain-node bsr bd4">
+        <div class="chain-node-circle"><i class="fas fa-store"></i></div>
+        <h4>Maha-Sainik Stores</h4>
+        <p>2,000+ organized veteran-owned canteens receive weekly stock deliveries reliably</p>
+      </div>
+      <div class="chain-connector"><i class="fas fa-chevron-right"></i></div>
+      <div class="chain-node bsr bd5">
+        <div class="chain-node-circle"><i class="fas fa-shopping-basket"></i></div>
+        <h4>End Consumer</h4>
+        <p>25M+ semi-urban families purchase your product at organized, trusted stores</p>
+      </div>
+    </div>
+
+    <div class="chain-benefits">
+      <div class="cbenefit bsr bd1">
+        <i class="fas fa-layer-group"></i>
+        <div>
+          <strong>Fewer Middlemen</strong>
+          <p>Direct manufacturer-to-warehouse flow cuts 2–3 distribution layers, reducing cost and increasing your margin protection.</p>
+        </div>
+      </div>
+      <div class="cbenefit bsr bd2">
+        <i class="fas fa-eye"></i>
+        <div>
+          <strong>Full Visibility</strong>
+          <p>Weekly sales reporting per store, per SKU, per district — you always know exactly where your product stands on the ground.</p>
+        </div>
+      </div>
+      <div class="cbenefit bsr bd3">
+        <i class="fas fa-bolt"></i>
+        <div>
+          <strong>Faster Market Reach</strong>
+          <p>Products reach taluka-level shelves in 48 hours from our central warehouse — faster than any traditional rural distribution setup.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════ PARTNERSHIP ENQUIRY FORM ══════════ -->
+<section class="enquiry-section" id="enquiry">
+  <div class="wrap">
+    <div class="enquiry-grid">
+
+      <!-- LEFT INFO -->
+      <div class="enquiry-info bsr left">
+        <span class="s-label">Get In Touch</span>
+        <h2 class="s-title">Start the Conversation.<br><span>We Move Fast.</span></h2>
+        <p>Fill out the form and our brand partnerships team will reach out within 24 hours. Early brand partners are securing first-mover shelf placement across all Phase 1 stores — this window is limited.</p>
+
+        <div class="what-you-get">
+          <h4>What You Get as a Partner</h4>
+          <div class="wyg-item">
+            <i class="fas fa-check"></i>
+            <span><strong>Guaranteed shelf access</strong> across 2,000+ organized stores</span>
+          </div>
+          <div class="wyg-item">
+            <i class="fas fa-check"></i>
+            <span><strong>Monthly volume commitments</strong> per SKU — reliable and trusted</span>
+          </div>
+          <div class="wyg-item">
+            <i class="fas fa-check"></i>
+            <span><strong>Sales data</strong> per store, per district</span>
+          </div>
+          <div class="wyg-item">
+            <i class="fas fa-check"></i>
+            <span><strong>One dedicated Account Manager</strong> — single point of contact always</span>
+          </div>
+          <div class="wyg-item">
+            <i class="fas fa-check"></i>
+            <span><strong>Co-branded festive campaign activations</strong> to drive footfall and brand recall</span>
+          </div>
+          <div class="wyg-item">
+            <i class="fas fa-check"></i>
+            <span><strong>MRP discipline guaranteed</strong> — your brand integrity protected at every store</span>
+          </div>
+          <div class="wyg-item">
+            <i class="fas fa-check"></i>
+            <span><strong>First-mover advantage</strong> — early partners secure preferred placement in Phase 1 rollout</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT FORM -->
+      <div class="enquiry-form-wrap bsr right">
+        <h3>Partnership Enquiry Form</h3>
+        <p>Tell us about your brand and we will get back to you with a tailored partnership proposal.</p>
+        <form id="brandForm">
+  <input type="hidden" name="access_key" value="0ad78dd1-e328-480b-9130-386b71c0795f">
+  <input type="hidden" name="subject" value="Brand Partnership Enquiry — Maha-Sainik Canteen">
+  <input type="hidden" name="from_name" value="Maha-Sainik Canteen Brand Portal">
+
+  <div class="form-row">
+    <div class="form-group">
+      <label>Company Name *</label>
+      <input type="text" name="company_name" placeholder="Your company or brand name" required>
+    </div>
+    <div class="form-group">
+      <label>Contact Person *</label>
+      <input type="text" name="contact_person" placeholder="Full name" required>
+    </div>
+  </div>
+  <div class="form-row">
+    <div class="form-group">
+      <label>Phone Number *</label>
+      <input type="tel" name="phone" placeholder="+91 XXXXX XXXXX" required>
+    </div>
+    <div class="form-group">
+      <label>Email Address *</label>
+      <input type="email" name="email" placeholder="you@company.com" required>
+    </div>
+  </div>
+  <div class="form-group">
+    <label>Product Category *</label>
+    <select name="product_category" required>
+      <option value="">-- Select your category --</option>
+      <option>Food & Groceries</option>
+      <option>Personal Care</option>
+      <option>Household & Cleaning</option>
+      <option>Beverages</option>
+      <option>Dairy & Staples</option>
+      <option>Packaged Snacks & Biscuits</option>
+      <option>Health & Wellness</option>
+      <option>Other FMCG</option>
+    </select>
+  </div>
+  <div class="form-group">
+    <label>Current Distribution Setup</label>
+    <select name="distribution_setup">
+      <option value="">-- Select --</option>
+      <option>Direct to Retailer</option>
+      <option>Through National Distributors</option>
+      <option>Through Regional Distributors</option>
+      <option>Limited / No Rural Distribution</option>
+      <option>Currently Exploring Options</option>
+    </select>
+  </div>
+  <div class="form-group">
+    <label>Districts / Regions of Interest</label>
+    <input type="text" name="regions" placeholder="e.g. Kolhapur, Sangli, Pan-Maharashtra...">
+  </div>
+  <div class="form-group">
+    <label>Tell Us About Your Brand & Goals</label>
+    <textarea name="message" placeholder="Brief description of your products, current market presence, and what you are looking to achieve through this partnership..."></textarea>
+  </div>
+  <button type="submit" class="btn-submit-brand">Submit Partnership Enquiry</button>
+  <p class="form-note">Your information is completely confidential.</p>
+</form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="index.html" class="logo" style="margin-bottom:18px;">
+          <div class="logo-icon"><i class="fas fa-shield-halved"></i></div>
+          <div class="logo-words">
+            <span class="l1" style="color:#fff;">Maha-Sainik</span>
+            <span class="l2" style="color:var(--yl);">Canteen Network</span>
+          </div>
+        </a>
+        <p>Empowering ex-servicemen and Agniveers with a proven retail business model, bringing organized grocery retail to Maharashtra's talukas and semi-urban areas.</p>
+        <span class="foot-tagline">"Trusted Shopping, Guaranteed Savings"</span> <div class="foot-social">
+          <a href="#" class="soc-btn"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="soc-btn"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="soc-btn"><i class="fab fa-youtube"></i></a>
+          <a href="https://wa.me/918657585282" class="soc-btn"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        
+      </div>
+      <div class="foot-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="founder.html">Founder</a></li>
+          <li><a href="team.html">Our Team</a></li>
+          <li><a href="contact.html">Register</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Our Services</h4>
+        <ul>
+          <li><a href="#">Store Setup & Design</a></li>
+          <li><a href="#">Subsidy Documentation</a></li>
+          <li><a href="#">Hands-On Training</a></li>
+          <li><a href="#">Supply Chain</a></li>
+          <li><a href="#">Ongoing Mentorship</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Office Working Hours</h4>
+        <ul class="foot-hours">
+          <li><span>Monday– Saturday </span><span> 10am – 6pm</span></li>
+          
+          <li><span>Sunday</span><span>Closed</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Maha-Sainik Canteen Network. All Rights Reserved.</span>
+      <span>Serving the Nation Through Enterprise | <a href="privacy-policy.html">Privacy Policy</a></span>
+    </div>
+  </div>
+</footer>
+
+<a href="tel:+918657585282" id="btt">
+  <i class="fas fa-phone"></i>
+</a>
+
+<script src="js/main.js"></script>
+<script>
+(function(){
+  /* scroll reveal */
+  const els = document.querySelectorAll('.bsr');
+  const io  = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.1 });
+  els.forEach(el => io.observe(el));
+
+  /* counter animation */
+  let counted = false;
+  const cio = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if(e.isIntersecting && !counted){
+        counted = true;
+        document.querySelectorAll('[data-target]').forEach(el => {
+          const target = +el.dataset.target;
+          const suffix = el.dataset.suffix || '';
+          let cur = 0;
+          const step = target / 65;
+          const id = setInterval(() => {
+            cur = Math.min(cur + step, target);
+            el.textContent = Math.round(cur) + suffix;
+            if(cur >= target) clearInterval(id);
+          }, 20);
+        });
+      }
+    });
+  }, { threshold: 0.3 });
+  const ns = document.querySelector('.network-section');
+  if(ns) cio.observe(ns);
+
+  /* form submit */
+  /* ── BRAND FORM ── */
+const brandForm = document.getElementById('brandForm');
+if (brandForm) {
+  brandForm.addEventListener('submit', async e => {
+    e.preventDefault();
+    const btn = brandForm.querySelector('[type=submit]');
+    const originalText = btn.textContent;
+    btn.textContent = 'Sending...';
+    btn.disabled = true;
+
+    const formData = new FormData(brandForm);
+    const data = Object.fromEntries(formData);
+
+    try {
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data)
+      });
+
+      const result = await response.json();
+
+      if (result.success) {
+        btn.textContent = '✓ Enquiry Submitted Successfully!';
+        btn.style.background = '#286b30';
+        btn.style.color = '#fff';
+        btn.style.borderColor = '#286b30';
+        brandForm.reset();
+        setTimeout(() => {
+          btn.textContent = originalText;
+          btn.style.background = '';
+          btn.style.color = '';
+          btn.style.borderColor = '';
+          btn.disabled = false;
+        }, 4000);
+      } else {
+        btn.textContent = '✗ Failed. Please Try Again.';
+        btn.style.background = '#c0392b';
+        btn.style.color = '#fff';
+        btn.style.borderColor = '#c0392b';
+        btn.disabled = false;
+        setTimeout(() => {
+          btn.textContent = originalText;
+          btn.style.background = '';
+          btn.style.color = '';
+          btn.style.borderColor = '';
+        }, 3000);
+      }
+    } catch (error) {
+      btn.textContent = '✗ Error. Please Try Again.';
+      btn.style.background = '#c0392b';
+      btn.style.color = '#fff';
+      btn.style.borderColor = '#c0392b';
+      btn.disabled = false;
+      setTimeout(() => {
+        btn.textContent = originalText;
+        btn.style.background = '';
+        btn.style.color = '';
+        btn.style.borderColor = '';
+      }, 3000);
+    }
+  });
+}
+
+
+
+})();
+</script>
+</body>
+</html>
